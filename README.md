@@ -178,11 +178,35 @@ learnstat/
 
 Add a rule by writing a function `(call, resolver, code) -> Suggestion | None` in `advisor.py`, appending it to `RULES`, and adding its concept to `knowledge.py`.
 
+## Citing
+
+If you use learnstat, please cite the paper (see [`CITATION.cff`](CITATION.cff)).
+
 ## Roadmap
 
 - A language-server (LSP) frontend for suggestions while typing in VS Code and JupyterLab. The advisor is already editor-agnostic.
 - More rules: multiple-comparison corrections, chi-square expected counts, normality checks before parametric tests, time-series plotting.
 - Learning-progress tracking, so advice fades as the user masters a concept.
+- A classroom study of whether learnstat improves method choice, compared with plain Jupyter and a general code assistant.
+
+## Reproducing the NTTS 2027 paper
+
+The scripts in [`benchmarks/`](benchmarks/README.md) reproduce Figure 2 and Table 1 of
+*Fix the slip, explain the method: a data-aware Python assistant for statistical training*
+(NTTS 2027, Brussels). They run offline:
+
+```bash
+pip install -e ".[dev]"
+python benchmarks/trainee_script.py
+python benchmarks/generated_slips.py --seed 2028
+```
+
+## Advice, not verdicts
+
+Whether an alternative is better depends on what the analysis is for, which learnstat cannot see. So every
+suggestion has a **Keep yours if** line that says when your original choice is the right one (for example the
+mean, when you need totals). `/describe` and `/alternatives` give the trade-offs, and `/reject <id> <reason>`
+records your decision in the dataset memory so it is not suggested again.
 
 ## Tests
 

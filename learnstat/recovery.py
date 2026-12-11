@@ -241,6 +241,32 @@ def _close(word: str, candidates, cutoff: float = 0.75) -> str | None:
     return matches[0] if matches[0] != word else None
 
 
+# Name-matching rule used for every automatic repair. Benchmarks swap it out
+# (see benchmarks/generated_slips.py) to compare learnstat's rule with plain
+# autocorrect; ``None`` means learnstat's own rule.
+Matcher = Callable[[str, list], "str | None"]
+_MATCHER: Matcher | None = None
+
+
+def set_matcher(matcher: Matcher | None) -> None:
+    """Replace the name-matching rule (``None`` restores learnstat's rule).
+
+    A replacement receives the misspelled name and the full list of valid
+    names and returns one of them or ``None``. learnstat's own pre-filters
+    (single-slip ambiguity, call-signature check) are bypassed, so only the
+    matching rule differs; the executor and fix validator stay the same.
+    """
+    global _MATCHER
+    _MATCHER = matcher
+
+
+def _match(word: str, candidates, cutoff: float = 0.75) -> str | None:
+    if _MATCHER is not None:
+        cands = [str(c) for c in candidates]
+        return _MATCHER(word, cands)
+    return _close(word, candidates, cutoff=cutoff)
+
+
 def _fits_call(obj: Any, attr: str, call: ast.Call | None) -> bool:
     """Whether ``obj.attr`` can be used the way the user's code uses it.
 
@@ -548,7 +574,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
             imp = COMMON_IMPORTS[name]
             return Fix("import", f"added the missing import `{imp}`", f"{imp}\n{stmt_src}")
         candidates = [k for k in ns if not k.startswith("_")] + dir(builtins)
-        new = _close(name, candidates, cutoff=0.8)
+        new = _match(name, candidates, cutoff=0.8)
         if new:
             spans = [(n.lineno, n.col_offset, n.end_lineno, n.end_col_offset, new)
                      for n in ast.walk(tree) if isinstance(n, ast.Name) and n.id == name]
@@ -564,8 +590,8 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
             return None
         public = [a for a in dir(obj) if not a.startswith("_")]
         if isinstance(obj, pd.DataFrame):
-            col = _close(name, list(obj.columns), cutoff=0.8)
-            if col is not None and _close(name, public, cutoff=0.8) is None:
+            col = _match(name, list(obj.columns), cutoff=0.8)
+            if col is not None and _match(name, public, cutoff=0.8) is None:
                 spans = [(n.value.end_lineno, n.value.end_col_offset, n.end_lineno, n.end_col_offset, f"[{col!r}]")
                          for n in nodes]
                 return Fix("column", f"`{name}` is not an attribute; selected the column `{col}` with `[{col!r}]`",
@@ -573,7 +599,10 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
         call = next((c for c in ast.walk(tree) if isinstance(c, ast.Call) and c.func in nodes), None)
         near = [a for a in public if _edit_distance(name, a) == 1
                 or difflib.SequenceMatcher(None, name, a).ratio() >= 0.75 or a.lower() == name.lower()]
-        new = _close(name, [a for a in near if _fits_call(obj, a, call)], cutoff=0.75)
+        if _MATCHER is not None:
+            new = _match(name, public)
+        else:
+            new = _close(name, [a for a in near if _fits_call(obj, a, call)], cutoff=0.75)
         if new:
             spans = [(n.value.end_lineno, n.value.end_col_offset, n.end_lineno, n.end_col_offset, f".{new}")
                      for n in nodes]
@@ -597,7 +626,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
         for k in keys:
             if k in columns:
                 continue
-            new = _close(k, columns, cutoff=0.75)
+            new = _match(k, columns, cutoff=0.75)
             if not new:
                 continue
             renames[k] = new
@@ -624,7 +653,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
                         params = {p for p in inspect.signature(func).parameters if p not in ("args", "kwargs")}
                     except (TypeError, ValueError):
                         pass
-                new = KWARG_ALIASES.get(bad) or _close(bad, params | COMMON_KWARGS, cutoff=0.75)
+                new = KWARG_ALIASES.get(bad) or _match(bad, params | COMMON_KWARGS, cutoff=0.75)
                 if new and new != bad:
                     end_col = kw.value.col_offset
                     span = (kw.lineno, kw.col_offset, kw.value.lineno, end_col, f"{new}=")
@@ -636,7 +665,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
         for n in ast.walk(tree):
             if isinstance(n, ast.Constant) and isinstance(n.value, str) and n.value and n.value in msg:
                 options = valid - {n.value}
-                new = _close(n.value, options, cutoff=0.75)
+                new = _match(n.value, options, cutoff=0.75)
                 if new:
                     return Fix("option", f"option value '{n.value}' -> '{new}' (closest valid choice)",
                                _replace_spans(stmt_src, [(n.lineno, n.col_offset, n.end_lineno, n.end_col_offset, repr(new))]),

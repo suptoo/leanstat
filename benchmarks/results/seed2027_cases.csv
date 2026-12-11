@@ -1,0 +1,1378 @@
+dataset,kind,target,slip,code,intended,matcher,outcome
+survey,column,respondent_id,respondnt_id,r = df['respondnt_id'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,espondent_id,r = df['espondent_id'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respondent-id,r = df['respondent-id'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respondent id,r = df['respondent id'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respodnent_id,r = df['respodnent_id'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respOndent_id,r = df['respOndent_id'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respondenttid,r = df['respondenttid'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respondentid,r = df['respondentid'],r = df['respondent_id'],learnstat,correct
+survey,column,respondent_id,respondent-id,r = df['respondent-id'],r = df['respondent_id'],learnstat,correct
+survey,column,age,ae,r = df['ae'],r = df['age'],learnstat,correct
+survey,column,age,gae,r = df['gae'],r = df['age'],learnstat,refused
+survey,column,age,agke,r = df['agke'],r = df['age'],learnstat,correct
+survey,column,age,nge,r = df['nge'],r = df['age'],learnstat,refused
+survey,column,age,gae,r = df['gae'],r = df['age'],learnstat,refused
+survey,column,age,aeg,r = df['aeg'],r = df['age'],learnstat,refused
+survey,column,age,Age,r = df['Age'],r = df['age'],learnstat,correct
+survey,column,age,ae,r = df['ae'],r = df['age'],learnstat,correct
+survey,column,age,gae,r = df['gae'],r = df['age'],learnstat,refused
+survey,column,income,incmme,r = df['incmme'],r = df['income'],learnstat,correct
+survey,column,income,iNcome,r = df['iNcome'],r = df['income'],learnstat,correct
+survey,column,income,incoce,r = df['incoce'],r = df['income'],learnstat,correct
+survey,column,income,incom,r = df['incom'],r = df['income'],learnstat,correct
+survey,column,income,incomE,r = df['incomE'],r = df['income'],learnstat,correct
+survey,column,income,Income,r = df['Income'],r = df['income'],learnstat,correct
+survey,column,income,icnome,r = df['icnome'],r = df['income'],learnstat,correct
+survey,column,income,ncome,r = df['ncome'],r = df['income'],learnstat,correct
+survey,column,income,incove,r = df['incove'],r = df['income'],learnstat,correct
+survey,column,gender,Gender,r = df['Gender'],r = df['gender'],learnstat,correct
+survey,column,gender,gendEr,r = df['gendEr'],r = df['gender'],learnstat,correct
+survey,column,gender,geNder,r = df['geNder'],r = df['gender'],learnstat,correct
+survey,column,gender,gneder,r = df['gneder'],r = df['gender'],learnstat,correct
+survey,column,gender,ender,r = df['ender'],r = df['gender'],learnstat,correct
+survey,column,gender,gendEr,r = df['gendEr'],r = df['gender'],learnstat,correct
+survey,column,gender,genedr,r = df['genedr'],r = df['gender'],learnstat,correct
+survey,column,gender,genoder,r = df['genoder'],r = df['gender'],learnstat,correct
+survey,column,gender,genider,r = df['genider'],r = df['gender'],learnstat,correct
+survey,column,country,counatry,r = df['counatry'],r = df['country'],learnstat,correct
+survey,column,country,conutry,r = df['conutry'],r = df['country'],learnstat,correct
+survey,column,country,cOuntry,r = df['cOuntry'],r = df['country'],learnstat,correct
+survey,column,country,coxuntry,r = df['coxuntry'],r = df['country'],learnstat,correct
+survey,column,country,zcountry,r = df['zcountry'],r = df['country'],learnstat,correct
+survey,column,country,contry,r = df['contry'],r = df['country'],learnstat,correct
+survey,column,country,cuontry,r = df['cuontry'],r = df['country'],learnstat,correct
+survey,column,country,cuontry,r = df['cuontry'],r = df['country'],learnstat,correct
+survey,column,country,countuy,r = df['countuy'],r = df['country'],learnstat,correct
+survey,column,group,gruop,r = df['gruop'],r = df['group'],learnstat,correct
+survey,column,group,grouqp,r = df['grouqp'],r = df['group'],learnstat,correct
+survey,column,group,rgoup,r = df['rgoup'],r = df['group'],learnstat,correct
+survey,column,group,gruop,r = df['gruop'],r = df['group'],learnstat,correct
+survey,column,group,gmroup,r = df['gmroup'],r = df['group'],learnstat,correct
+survey,column,group,gRoup,r = df['gRoup'],r = df['group'],learnstat,correct
+survey,column,group,grtup,r = df['grtup'],r = df['group'],learnstat,correct
+survey,column,group,groump,r = df['groump'],r = df['group'],learnstat,correct
+survey,column,group,griup,r = df['griup'],r = df['group'],learnstat,correct
+survey,column,score,dscore,r = df['dscore'],r = df['score'],learnstat,correct
+survey,column,score,scnore,r = df['scnore'],r = df['score'],learnstat,correct
+survey,column,score,core,r = df['core'],r = df['score'],learnstat,correct
+survey,column,score,socre,r = df['socre'],r = df['score'],learnstat,correct
+survey,column,score,scoe,r = df['scoe'],r = df['score'],learnstat,correct
+survey,column,score,scsore,r = df['scsore'],r = df['score'],learnstat,correct
+survey,column,score,scorn,r = df['scorn'],r = df['score'],learnstat,correct
+survey,column,score,core,r = df['core'],r = df['score'],learnstat,correct
+survey,column,score,scOre,r = df['scOre'],r = df['score'],learnstat,correct
+survey,column,hours_online,hous_online,r = df['hous_online'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,hours_onlnie,r = df['hours_onlnie'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,hours_onlige,r = df['hours_onlige'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,htours_online,r = df['htours_online'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,hours_onlikne,r = df['hours_onlikne'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,horus_online,r = df['horus_online'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,hours online,r = df['hours online'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,hours_onlne,r = df['hours_onlne'],r = df['hours_online'],learnstat,correct
+survey,column,hours_online,hours_onilne,r = df['hours_onilne'],r = df['hours_online'],learnstat,correct
+survey,column,signup_date,sigfup_date,r = df['sigfup_date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,sggnup_date,r = df['sggnup_date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,sigunp_date,r = df['sigunp_date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,signu_date,r = df['signu_date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,sfignup_date,r = df['sfignup_date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,singup_date,r = df['singup_date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,signup date,r = df['signup date'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,signupd_ate,r = df['signupd_ate'],r = df['signup_date'],learnstat,correct
+survey,column,signup_date,signup_duate,r = df['signup_duate'],r = df['signup_date'],learnstat,correct
+survey,column,spend,speNd,r = df['speNd'],r = df['spend'],learnstat,correct
+survey,column,spend,sopend,r = df['sopend'],r = df['spend'],learnstat,correct
+survey,column,spend,psend,r = df['psend'],r = df['spend'],learnstat,correct
+survey,column,spend,spenud,r = df['spenud'],r = df['spend'],learnstat,correct
+survey,column,spend,spenc,r = df['spenc'],r = df['spend'],learnstat,correct
+survey,column,spend,sspend,r = df['sspend'],r = df['spend'],learnstat,correct
+survey,column,spend,send,r = df['send'],r = df['spend'],learnstat,correct
+survey,column,spend,spned,r = df['spned'],r = df['spend'],learnstat,correct
+survey,column,spend,sepnd,r = df['sepnd'],r = df['spend'],learnstat,correct
+survey,method,groupby,gorupby,r = df.gorupby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,gRoupby,r = df.gRoupby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,jroupby,r = df.jroupby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,gropby,r = df.gropby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,groupbty,r = df.groupbty('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,grnupby,r = df.grnupby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,gfoupby,r = df.gfoupby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,groupuby,r = df.groupuby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,groupby,roupby,r = df.roupby('country')['hours_online'].mean(),r = df.groupby('country')['hours_online'].mean(),learnstat,correct
+survey,method,describe,dqescribe,r = df['hours_online'].dqescribe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,descpribe,r = df['hours_online'].descpribe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,describle,r = df['hours_online'].describle(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,dejcribe,r = df['hours_online'].dejcribe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,cescribe,r = df['hours_online'].cescribe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,descoibe,r = df['hours_online'].descoibe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,edscribe,r = df['hours_online'].edscribe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,dencribe,r = df['hours_online'].dencribe(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,describe,describE,r = df['hours_online'].describE(),r = df['hours_online'].describe(),learnstat,correct
+survey,method,mean,meap,r = df['hours_online'].meap(),r = df['hours_online'].mean(),learnstat,refused
+survey,method,mean,meln,r = df['hours_online'].meln(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,Mean,r = df['hours_online'].Mean(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,ean,r = df['hours_online'].ean(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,mea,r = df['hours_online'].mea(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,mena,r = df['hours_online'].mena(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,meaN,r = df['hours_online'].meaN(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,eman,r = df['hours_online'].eman(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,mean,meAn,r = df['hours_online'].meAn(),r = df['hours_online'].mean(),learnstat,correct
+survey,method,median,meDian,r = df['hours_online'].meDian(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,meidan,r = df['hours_online'].meidan(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,meidan,r = df['hours_online'].meidan(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,medIan,r = df['hours_online'].medIan(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,mednan,r = df['hours_online'].mednan(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,mdian,r = df['hours_online'].mdian(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,medina,r = df['hours_online'].medina(),r = df['hours_online'].median(),learnstat,correct
+survey,method,median,meian,r = df['hours_online'].meian(),r = df['hours_online'].median(),learnstat,refused
+survey,method,median,Median,r = df['hours_online'].Median(),r = df['hours_online'].median(),learnstat,correct
+survey,method,sum,sUm,r = df['hours_online'].sUm(),r = df['hours_online'].sum(),learnstat,correct
+survey,method,sum,dsum,r = df['hours_online'].dsum(),r = df['hours_online'].sum(),learnstat,correct
+survey,method,sum,Sum,r = df['hours_online'].Sum(),r = df['hours_online'].sum(),learnstat,correct
+survey,method,sum,suhm,r = df['hours_online'].suhm(),r = df['hours_online'].sum(),learnstat,correct
+survey,method,sum,usm,r = df['hours_online'].usm(),r = df['hours_online'].sum(),learnstat,refused
+survey,method,sum,usm,r = df['hours_online'].usm(),r = df['hours_online'].sum(),learnstat,refused
+survey,method,sum,sua,r = df['hours_online'].sua(),r = df['hours_online'].sum(),learnstat,refused
+survey,method,sum,usm,r = df['hours_online'].usm(),r = df['hours_online'].sum(),learnstat,refused
+survey,method,sum,swum,r = df['hours_online'].swum(),r = df['hours_online'].sum(),learnstat,correct
+survey,method,std,ptd,r = df['hours_online'].ptd(),r = df['hours_online'].std(),learnstat,refused
+survey,method,std,Std,r = df['hours_online'].Std(),r = df['hours_online'].std(),learnstat,correct
+survey,method,std,sdt,r = df['hours_online'].sdt(),r = df['hours_online'].std(),learnstat,refused
+survey,method,std,sd,r = df['hours_online'].sd(),r = df['hours_online'].std(),learnstat,correct
+survey,method,std,tsd,r = df['hours_online'].tsd(),r = df['hours_online'].std(),learnstat,refused
+survey,method,std,sTd,r = df['hours_online'].sTd(),r = df['hours_online'].std(),learnstat,correct
+survey,method,std,sdt,r = df['hours_online'].sdt(),r = df['hours_online'].std(),learnstat,refused
+survey,method,std,sad,r = df['hours_online'].sad(),r = df['hours_online'].std(),learnstat,refused
+survey,method,std,Std,r = df['hours_online'].Std(),r = df['hours_online'].std(),learnstat,correct
+survey,method,var,vayr,r = df['hours_online'].vayr(),r = df['hours_online'].var(),learnstat,correct
+survey,method,var,vaR,r = df['hours_online'].vaR(),r = df['hours_online'].var(),learnstat,correct
+survey,method,var,tvar,r = df['hours_online'].tvar(),r = df['hours_online'].var(),learnstat,correct
+survey,method,var,vr,r = df['hours_online'].vr(),r = df['hours_online'].var(),learnstat,correct
+survey,method,var,vra,r = df['hours_online'].vra(),r = df['hours_online'].var(),learnstat,refused
+survey,method,var,avr,r = df['hours_online'].avr(),r = df['hours_online'].var(),learnstat,refused
+survey,method,var,avr,r = df['hours_online'].avr(),r = df['hours_online'].var(),learnstat,refused
+survey,method,var,vaR,r = df['hours_online'].vaR(),r = df['hours_online'].var(),learnstat,correct
+survey,method,var,vr,r = df['hours_online'].vr(),r = df['hours_online'].var(),learnstat,correct
+survey,method,min,miN,r = df['hours_online'].miN(),r = df['hours_online'].min(),learnstat,correct
+survey,method,min,mn,r = df['hours_online'].mn(),r = df['hours_online'].min(),learnstat,correct
+survey,method,min,mIn,r = df['hours_online'].mIn(),r = df['hours_online'].min(),learnstat,correct
+survey,method,min,mein,r = df['hours_online'].mein(),r = df['hours_online'].min(),learnstat,refused
+survey,method,min,mjin,r = df['hours_online'].mjin(),r = df['hours_online'].min(),learnstat,correct
+survey,method,min,Min,r = df['hours_online'].Min(),r = df['hours_online'].min(),learnstat,correct
+survey,method,min,bin,r = df['hours_online'].bin(),r = df['hours_online'].min(),learnstat,refused
+survey,method,min,man,r = df['hours_online'].man(),r = df['hours_online'].min(),learnstat,refused
+survey,method,min,mni,r = df['hours_online'].mni(),r = df['hours_online'].min(),learnstat,refused
+survey,method,max,mrx,r = df['hours_online'].mrx(),r = df['hours_online'].max(),learnstat,refused
+survey,method,max,mvx,r = df['hours_online'].mvx(),r = df['hours_online'].max(),learnstat,refused
+survey,method,max,amx,r = df['hours_online'].amx(),r = df['hours_online'].max(),learnstat,refused
+survey,method,max,mam,r = df['hours_online'].mam(),r = df['hours_online'].max(),learnstat,refused
+survey,method,max,Max,r = df['hours_online'].Max(),r = df['hours_online'].max(),learnstat,correct
+survey,method,max,mxa,r = df['hours_online'].mxa(),r = df['hours_online'].max(),learnstat,refused
+survey,method,max,mvax,r = df['hours_online'].mvax(),r = df['hours_online'].max(),learnstat,correct
+survey,method,max,jmax,r = df['hours_online'].jmax(),r = df['hours_online'].max(),learnstat,correct
+survey,method,max,eax,r = df['hours_online'].eax(),r = df['hours_online'].max(),learnstat,refused
+survey,method,count,cOunt,r = df['hours_online'].cOunt(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,coung,r = df['hours_online'].coung(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,ount,r = df['hours_online'].ount(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,counht,r = df['hours_online'].counht(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,bount,r = df['hours_online'].bount(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,ocunt,r = df['hours_online'].ocunt(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,coumnt,r = df['hours_online'].coumnt(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,ckunt,r = df['hours_online'].ckunt(),r = df['hours_online'].count(),learnstat,correct
+survey,method,count,counT,r = df['hours_online'].counT(),r = df['hours_online'].count(),learnstat,correct
+survey,method,nunique,nuniquq,r = df['country'].nuniquq(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,nuinque,r = df['country'].nuinque(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,nuique,r = df['country'].nuique(),r = df['country'].nunique(),learnstat,refused
+survey,method,nunique,nnuique,r = df['country'].nnuique(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,nuNique,r = df['country'].nuNique(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,nuniqut,r = df['country'].nuniqut(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,nuniuqe,r = df['country'].nuniuqe(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,mnunique,r = df['country'].mnunique(),r = df['country'].nunique(),learnstat,correct
+survey,method,nunique,nuniqte,r = df['country'].nuniqte(),r = df['country'].nunique(),learnstat,correct
+survey,method,unique,Unique,r = df['country'].Unique(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,uniqeu,r = df['country'].uniqeu(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,uniquE,r = df['country'].uniquE(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,uinque,r = df['country'].uinque(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,cnique,r = df['country'].cnique(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,nique,r = df['country'].nique(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,unixque,r = df['country'].unixque(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,uniquE,r = df['country'].uniquE(),r = df['country'].unique(),learnstat,correct
+survey,method,unique,Unique,r = df['country'].Unique(),r = df['country'].unique(),learnstat,correct
+survey,method,value_counts,value_counst,r = df['country'].value_counst(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,vglue_counts,r = df['country'].vglue_counts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,vzlue_counts,r = df['country'].vzlue_counts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,valueCounts,r = df['country'].valueCounts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,value_cqunts,r = df['country'].value_cqunts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,valle_counts,r = df['country'].valle_counts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,valuecounts,r = df['country'].valuecounts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,valu_ecounts,r = df['country'].valu_ecounts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,value_counts,valu_ecounts,r = df['country'].valu_ecounts(),r = df['country'].value_counts(),learnstat,correct
+survey,method,head,hhead,r = df['hours_online'].hhead(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,hEad,r = df['hours_online'].hEad(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,hEad,r = df['hours_online'].hEad(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,hevad,r = df['hours_online'].hevad(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,heabd,r = df['hours_online'].heabd(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,ehead,r = df['hours_online'].ehead(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,heda,r = df['hours_online'].heda(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,qhead,r = df['hours_online'].qhead(),r = df['hours_online'].head(),learnstat,correct
+survey,method,head,hea,r = df['hours_online'].hea(),r = df['hours_online'].head(),learnstat,correct
+survey,method,tail,tali,r = df['hours_online'].tali(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,taiL,r = df['hours_online'].taiL(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,tial,r = df['hours_online'].tial(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,taiL,r = df['hours_online'].taiL(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,tAil,r = df['hours_online'].tAil(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,dail,r = df['hours_online'].dail(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,Tail,r = df['hours_online'].Tail(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,tauil,r = df['hours_online'].tauil(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,tail,taixl,r = df['hours_online'].taixl(),r = df['hours_online'].tail(),learnstat,correct
+survey,method,abs,abn,r = df['hours_online'].abn(),r = df['hours_online'].abs(),learnstat,refused
+survey,method,abs,aubs,r = df['hours_online'].aubs(),r = df['hours_online'].abs(),learnstat,correct
+survey,method,abs,abss,r = df['hours_online'].abss(),r = df['hours_online'].abs(),learnstat,correct
+survey,method,abs,ab,r = df['hours_online'].ab(),r = df['hours_online'].abs(),learnstat,correct
+survey,method,abs,ays,r = df['hours_online'].ays(),r = df['hours_online'].abs(),learnstat,refused
+survey,method,abs,asb,r = df['hours_online'].asb(),r = df['hours_online'].abs(),learnstat,refused
+survey,method,abs,abss,r = df['hours_online'].abss(),r = df['hours_online'].abs(),learnstat,correct
+survey,method,abs,aBs,r = df['hours_online'].aBs(),r = df['hours_online'].abs(),learnstat,correct
+survey,method,abs,aBs,r = df['hours_online'].aBs(),r = df['hours_online'].abs(),learnstat,correct
+survey,method,round,rofnd,r = df['hours_online'].rofnd(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,rounl,r = df['hours_online'].rounl(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,rdund,r = df['hours_online'].rdund(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,roulnd,r = df['hours_online'].roulnd(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,roumnd,r = df['hours_online'].roumnd(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,rounfd,r = df['hours_online'].rounfd(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,roudn,r = df['hours_online'].roudn(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,rcund,r = df['hours_online'].rcund(),r = df['hours_online'].round(),learnstat,correct
+survey,method,round,rounD,r = df['hours_online'].rounD(),r = df['hours_online'].round(),learnstat,correct
+survey,method,cumsum,cumum,r = df['hours_online'].cumum(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cuumsum,r = df['hours_online'].cuumsum(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cUmsum,r = df['hours_online'].cUmsum(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cumsUm,r = df['hours_online'].cumsUm(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cumsuM,r = df['hours_online'].cumsuM(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cdumsum,r = df['hours_online'].cdumsum(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,Cumsum,r = df['hours_online'].Cumsum(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cumsmu,r = df['hours_online'].cumsmu(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,cumsum,cumsmu,r = df['hours_online'].cumsmu(),r = df['hours_online'].cumsum(),learnstat,correct
+survey,method,quantile,quantilm,r = df['hours_online'].quantilm(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,quantIle,r = df['hours_online'].quantIle(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,quAntile,r = df['hours_online'].quAntile(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,qauntile,r = df['hours_online'].qauntile(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,quantibe,r = df['hours_online'].quantibe(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,qantile,r = df['hours_online'].qantile(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,buantile,r = df['hours_online'].buantile(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,quanTile,r = df['hours_online'].quanTile(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,quantile,quanTile,r = df['hours_online'].quanTile(0.9),r = df['hours_online'].quantile(0.9),learnstat,correct
+survey,method,idxmax,idxnax,r = df['hours_online'].idxnax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,iDxmax,r = df['hours_online'].iDxmax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,idxmaX,r = df['hours_online'].idxmaX(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,iadxmax,r = df['hours_online'].iadxmax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,idfxmax,r = df['hours_online'].idfxmax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,idmxax,r = df['hours_online'].idmxax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,kidxmax,r = df['hours_online'].kidxmax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,idxmx,r = df['hours_online'].idxmx(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmax,Idxmax,r = df['hours_online'].Idxmax(),r = df['hours_online'].idxmax(),learnstat,correct
+survey,method,idxmin,idoxmin,r = df['hours_online'].idoxmin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,bidxmin,r = df['hours_online'].bidxmin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,idxmIn,r = df['hours_online'].idxmIn(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,idxgmin,r = df['hours_online'].idxgmin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,idmxin,r = df['hours_online'].idmxin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,idxmn,r = df['hours_online'].idxmn(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,idlxmin,r = df['hours_online'].idlxmin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,dixmin,r = df['hours_online'].dixmin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,idxmin,idxMin,r = df['hours_online'].idxMin(),r = df['hours_online'].idxmin(),learnstat,correct
+survey,method,isna,isan,r = df['hours_online'].isan(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,isNa,r = df['hours_online'].isNa(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,isan,r = df['hours_online'].isan(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,isns,r = df['hours_online'].isns(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,sina,r = df['hours_online'].sina(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,isnk,r = df['hours_online'].isnk(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,sna,r = df['hours_online'].sna(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,isja,r = df['hours_online'].isja(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,isna,isNa,r = df['hours_online'].isNa(),r = df['hours_online'].isna(),learnstat,correct
+survey,method,sort_values,sortq_values,r = df['hours_online'].sortq_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,sot_values,r = df['hours_online'].sot_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,sort_valuEs,r = df['hours_online'].sort_valuEs(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,sot_values,r = df['hours_online'].sot_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,sort_vaues,r = df['hours_online'].sort_vaues(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,soprt_values,r = df['hours_online'].soprt_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,rsort_values,r = df['hours_online'].rsort_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,msort_values,r = df['hours_online'].msort_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,sort_values,uort_values,r = df['hours_online'].uort_values(),r = df['hours_online'].sort_values(),learnstat,correct
+survey,method,rank,ranp,r = df['hours_online'].ranp(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,ranok,r = df['hours_online'].ranok(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,ralk,r = df['hours_online'].ralk(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,raNk,r = df['hours_online'].raNk(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,rak,r = df['hours_online'].rak(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,arnk,r = df['hours_online'].arnk(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,rak,r = df['hours_online'].rak(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,raunk,r = df['hours_online'].raunk(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,rank,ranf,r = df['hours_online'].ranf(),r = df['hours_online'].rank(),learnstat,correct
+survey,method,mode,moed,r = df['country'].moed(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,omde,r = df['country'].omde(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,mOde,r = df['country'].mOde(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,iode,r = df['country'].iode(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,omde,r = df['country'].omde(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,modw,r = df['country'].modw(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,mofe,r = df['country'].mofe(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,mOde,r = df['country'].mOde(),r = df['country'].mode(),learnstat,correct
+survey,method,mode,mOde,r = df['country'].mOde(),r = df['country'].mode(),learnstat,correct
+survey,method,mod,omd,r = df['hours_online'].omd(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,method,mod,mcod,r = df['hours_online'].mcod(2),r = df['hours_online'].mod(2),learnstat,correct
+survey,method,mod,smod,r = df['hours_online'].smod(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,method,mod,mdo,r = df['hours_online'].mdo(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,method,mod,omd,r = df['hours_online'].omd(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,method,mod,omd,r = df['hours_online'].omd(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,method,mod,Mod,r = df['hours_online'].Mod(2),r = df['hours_online'].mod(2),learnstat,correct
+survey,method,mod,mdo,r = df['hours_online'].mdo(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,method,mod,bod,r = df['hours_online'].bod(2),r = df['hours_online'].mod(2),learnstat,refused
+survey,keyword,normalize,normalIze,r = df['country'].value_counts(normalIze=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,normalizb,r = df['country'].value_counts(normalizb=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,normalIze,r = df['country'].value_counts(normalIze=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,normalile,r = df['country'].value_counts(normalile=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,pormalize,r = df['country'].value_counts(pormalize=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,normAlize,r = df['country'].value_counts(normAlize=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,normwlize,r = df['country'].value_counts(normwlize=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,normalIze,r = df['country'].value_counts(normalIze=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,normalize,neormalize,r = df['country'].value_counts(neormalize=True),r = df['country'].value_counts(normalize=True),learnstat,correct
+survey,keyword,ascending,asbending,r = df['hours_online'].sort_values(asbending=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascendeing,r = df['hours_online'].sort_values(ascendeing=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascendijng,r = df['hours_online'].sort_values(ascendijng=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascenbing,r = df['hours_online'].sort_values(ascenbing=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascendig,r = df['hours_online'].sort_values(ascendig=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascevding,r = df['hours_online'].sort_values(ascevding=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,Ascending,r = df['hours_online'].sort_values(Ascending=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascendinG,r = df['hours_online'].sort_values(ascendinG=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,ascending,ascencding,r = df['hours_online'].sort_values(ascencding=False),r = df['hours_online'].sort_values(ascending=False),learnstat,correct
+survey,keyword,decimals,ecimals,r = df['hours_online'].round(ecimals=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,dEcimals,r = df['hours_online'].round(dEcimals=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,ducimals,r = df['hours_online'].round(ducimals=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,deicmals,r = df['hours_online'].round(deicmals=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,decimapls,r = df['hours_online'].round(decimapls=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,decimials,r = df['hours_online'].round(decimials=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,decimaLs,r = df['hours_online'].round(decimaLs=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,decimaLs,r = df['hours_online'].round(decimaLs=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,decimals,deCimals,r = df['hours_online'].round(deCimals=1),r = df['hours_online'].round(decimals=1),learnstat,correct
+survey,keyword,ddof,dDof,r = df['hours_online'].std(dDof=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,ddOf,r = df['hours_online'].std(ddOf=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,ddo,r = df['hours_online'].std(ddo=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,ddocf,r = df['hours_online'].std(ddocf=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,vddof,r = df['hours_online'].std(vddof=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,ddfo,r = df['hours_online'].std(ddfo=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,ddosf,r = df['hours_online'].std(ddosf=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,dydof,r = df['hours_online'].std(dydof=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,ddof,dddf,r = df['hours_online'].std(dddf=0),r = df['hours_online'].std(ddof=0),learnstat,correct
+survey,keyword,skipna,skipNa,r = df['hours_online'].mean(skipNa=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,skipnA,r = df['hours_online'].mean(skipnA=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,skzpna,r = df['hours_online'].mean(skzpna=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,skinna,r = df['hours_online'].mean(skinna=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,skpna,r = df['hours_online'].mean(skpna=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,xskipna,r = df['hours_online'].mean(xskipna=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,skipan,r = df['hours_online'].mean(skipan=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,ksipna,r = df['hours_online'].mean(ksipna=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,skipna,skipnk,r = df['hours_online'].mean(skipnk=False),r = df['hours_online'].mean(skipna=False),learnstat,correct
+survey,keyword,numeric_only,numeric_ony,r = df.mean(numeric_ony=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numlric_only,r = df.mean(numlric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numeric_onyl,r = df.mean(numeric_onyl=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numeric_ony,r = df.mean(numeric_ony=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numeric_oly,r = df.mean(numeric_oly=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numjeric_only,r = df.mean(numjeric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numeqric_only,r = df.mean(numeqric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,numxeric_only,r = df.mean(numxeric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,numeric_only,nyumeric_only,r = df.mean(nyumeric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+survey,keyword,dropna,kdropna,r = df['country'].value_counts(kdropna=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,kdropna,r = df['country'].value_counts(kdropna=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,dropnA,r = df['country'].value_counts(dropnA=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,djopna,r = df['country'].value_counts(djopna=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,dorpna,r = df['country'].value_counts(dorpna=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,dorpna,r = df['country'].value_counts(dorpna=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,dropn,r = df['country'].value_counts(dropn=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,drona,r = df['country'].value_counts(drona=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,dropna,dropn,r = df['country'].value_counts(dropn=False),r = df['country'].value_counts(dropna=False),learnstat,correct
+survey,keyword,percentiles,pyercentiles,"r = df['hours_online'].describe(pyercentiles=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,percnetiles,"r = df['hours_online'].describe(percnetiles=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,pekcentiles,"r = df['hours_online'].describe(pekcentiles=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,percentiljs,"r = df['hours_online'].describe(percentiljs=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,peRcentiles,"r = df['hours_online'].describe(peRcentiles=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,percentiLes,"r = df['hours_online'].describe(percentiLes=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,percentilxes,"r = df['hours_online'].describe(percentilxes=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,percentileS,"r = df['hours_online'].describe(percentileS=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,keyword,percentiles,percetniles,"r = df['hours_online'].describe(percetniles=[0.1, 0.9])","r = df['hours_online'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,column,COUNTRY,cOUNTRY,r = df['cOUNTRY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUNtRY,r = df['COUNtRY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUNTrY,r = df['COUNTrY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUNgRY,r = df['COUNgRY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUNtRY,r = df['COUNtRY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUNTRy,r = df['COUNTRy'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUNTrY,r = df['COUNTrY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,COUnTRY,r = df['COUnTRY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,COUNTRY,cCOUNTRY,r = df['cCOUNTRY'],r = df['COUNTRY'],learnstat,correct
+lfs,column,YEAR,EYAR,r = df['EYAR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YeAR,r = df['YeAR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YEaR,r = df['YEaR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YeAR,r = df['YeAR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YEjR,r = df['YEjR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YEAtR,r = df['YEAtR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,yEAR,r = df['yEAR'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YEAr,r = df['YEAr'],r = df['YEAR'],learnstat,correct
+lfs,column,YEAR,YEmAR,r = df['YEmAR'],r = df['YEAR'],learnstat,correct
+lfs,column,QUARTER,QAURTER,r = df['QAURTER'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUARETR,r = df['QUARETR'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QARTER,r = df['QARTER'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUARTEx,r = df['QUARTEx'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUARTyER,r = df['QUARTyER'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUARTEf,r = df['QUARTEf'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUARER,r = df['QUARER'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUArTER,r = df['QUArTER'],r = df['QUARTER'],learnstat,correct
+lfs,column,QUARTER,QUARTR,r = df['QUARTR'],r = df['QUARTER'],learnstat,correct
+lfs,column,SEX,SXE,r = df['SXE'],r = df['SEX'],learnstat,refused
+lfs,column,SEX,eSEX,r = df['eSEX'],r = df['SEX'],learnstat,correct
+lfs,column,SEX,EX,r = df['EX'],r = df['SEX'],learnstat,correct
+lfs,column,SEX,SeX,r = df['SeX'],r = df['SEX'],learnstat,correct
+lfs,column,SEX,wEX,r = df['wEX'],r = df['SEX'],learnstat,refused
+lfs,column,SEX,SeX,r = df['SeX'],r = df['SEX'],learnstat,correct
+lfs,column,SEX,vSEX,r = df['vSEX'],r = df['SEX'],learnstat,correct
+lfs,column,SEX,lEX,r = df['lEX'],r = df['SEX'],learnstat,refused
+lfs,column,SEX,SEx,r = df['SEx'],r = df['SEX'],learnstat,correct
+lfs,column,AGE,GAE,r = df['GAE'],r = df['AGE'],learnstat,refused
+lfs,column,AGE,AgE,r = df['AgE'],r = df['AGE'],learnstat,correct
+lfs,column,AGE,GAE,r = df['GAE'],r = df['AGE'],learnstat,refused
+lfs,column,AGE,AG,r = df['AG'],r = df['AGE'],learnstat,correct
+lfs,column,AGE,aGE,r = df['aGE'],r = df['AGE'],learnstat,correct
+lfs,column,AGE,AEG,r = df['AEG'],r = df['AGE'],learnstat,refused
+lfs,column,AGE,AGo,r = df['AGo'],r = df['AGE'],learnstat,refused
+lfs,column,AGE,AnGE,r = df['AnGE'],r = df['AGE'],learnstat,correct
+lfs,column,AGE,GAE,r = df['GAE'],r = df['AGE'],learnstat,refused
+lfs,column,ILOSTAT,ILOTAT,r = df['ILOTAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,ILOTSAT,r = df['ILOTSAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,ILOShAT,r = df['ILOShAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,IOLSTAT,r = df['IOLSTAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,IOLSTAT,r = df['IOLSTAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,ILOSTAi,r = df['ILOSTAi'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,IaOSTAT,r = df['IaOSTAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,LIOSTAT,r = df['LIOSTAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,ILOSTAT,IOLSTAT,r = df['IOLSTAT'],r = df['ILOSTAT'],learnstat,correct
+lfs,column,HWUSUAL,HWUdSUAL,r = df['HWUdSUAL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HWUSUvL,r = df['HWUSUvL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HWUSwUAL,r = df['HWUSwUAL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HWUUSAL,r = df['HWUUSAL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HwUSUAL,r = df['HwUSUAL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HWUSUAl,r = df['HWUSUAl'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HUSUAL,r = df['HUSUAL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HWUSUuL,r = df['HWUSUuL'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWUSUAL,HWUSUAl,r = df['HWUSUAl'],r = df['HWUSUAL'],learnstat,correct
+lfs,column,HWACTUAL,HWACTUL,r = df['HWACTUL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HWACtUAL,r = df['HWACtUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HACTUAL,r = df['HACTUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HWCATUAL,r = df['HWCATUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,hWACTUAL,r = df['hWACTUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HWATCUAL,r = df['HWATCUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HWATUAL,r = df['HWATUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HWACUTAL,r = df['HWACUTAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,HWACTUAL,HACTUAL,r = df['HACTUAL'],r = df['HWACTUAL'],learnstat,correct
+lfs,column,NACE1D,NAcE1D,r = df['NAcE1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NArCE1D,r = df['NArCE1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NAC1D,r = df['NAC1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,uNACE1D,r = df['uNACE1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NACEb1D,r = df['NACEb1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NAE1D,r = df['NAE1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NmACE1D,r = df['NmACE1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NACEdD,r = df['NACEdD'],r = df['NACE1D'],learnstat,correct
+lfs,column,NACE1D,NAC1D,r = df['NAC1D'],r = df['NACE1D'],learnstat,correct
+lfs,column,ISCO1D,ISCO1d,r = df['ISCO1d'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,ICO1D,r = df['ICO1D'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,IsCO1D,r = df['IsCO1D'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,ISCO1aD,r = df['ISCO1aD'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,ISCO1z,r = df['ISCO1z'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,IScO1D,r = df['IScO1D'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,dSCO1D,r = df['dSCO1D'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,ISCO1d,r = df['ISCO1d'],r = df['ISCO1D'],learnstat,correct
+lfs,column,ISCO1D,ISiCO1D,r = df['ISiCO1D'],r = df['ISCO1D'],learnstat,correct
+lfs,column,DEGURBA,DEGUBRA,r = df['DEGUBRA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,DEGUhBA,r = df['DEGUhBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,DEGURB,r = df['DEGURB'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,EDGURBA,r = df['EDGURBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,DEGUrBA,r = df['DEGUrBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,dEGURBA,r = df['dEGURBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,DGEURBA,r = df['DGEURBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,DGURBA,r = df['DGURBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,DEGURBA,EDGURBA,r = df['EDGURBA'],r = df['DEGURBA'],learnstat,correct
+lfs,column,HATLEVEL,ATLEVEL,r = df['ATLEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,HATLVEL,r = df['HATLVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,AHTLEVEL,r = df['AHTLEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,HATLcVEL,r = df['HATLcVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,HaTLEVEL,r = df['HaTLEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,HAtLEVEL,r = df['HAtLEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,HATLmEVEL,r = df['HATLmEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,AHTLEVEL,r = df['AHTLEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,HATLEVEL,HALTEVEL,r = df['HALTEVEL'],r = df['HATLEVEL'],learnstat,correct
+lfs,column,FTPT,FTP,r = df['FTP'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FTPgT,r = df['FTPgT'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FPTT,r = df['FPTT'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FTeT,r = df['FTeT'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FTpT,r = df['FTpT'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FiTPT,r = df['FiTPT'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FTxT,r = df['FTxT'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,FTP,r = df['FTP'],r = df['FTPT'],learnstat,correct
+lfs,column,FTPT,yTPT,r = df['yTPT'],r = df['FTPT'],learnstat,correct
+lfs,column,COEFF,OCEFF,r = df['OCEFF'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,COEFf,r = df['COEFf'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,OCEFF,r = df['OCEFF'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,COsFF,r = df['COsFF'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,ClEFF,r = df['ClEFF'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,COEFf,r = df['COEFf'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,OCEFF,r = df['OCEFF'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,COFEF,r = df['COFEF'],r = df['COEFF'],learnstat,correct
+lfs,column,COEFF,CEFF,r = df['CEFF'],r = df['COEFF'],learnstat,correct
+lfs,method,groupby,groupry,r = df.groupry('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,gRoupby,r = df.gRoupby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,grocpby,r = df.grocpby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,groupbw,r = df.groupbw('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,droupby,r = df.droupby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,roupby,r = df.roupby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,grouPby,r = df.grouPby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,gropuby,r = df.gropuby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,groupby,grodupby,r = df.grodupby('NACE1D')['HWUSUAL'].mean(),r = df.groupby('NACE1D')['HWUSUAL'].mean(),learnstat,correct
+lfs,method,describe,desctibe,r = df['HWUSUAL'].desctibe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,edscribe,r = df['HWUSUAL'].edscribe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,descrie,r = df['HWUSUAL'].descrie(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,descrbie,r = df['HWUSUAL'].descrbie(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,zescribe,r = df['HWUSUAL'].zescribe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,descirbe,r = df['HWUSUAL'].descirbe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,descrqibe,r = df['HWUSUAL'].descrqibe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,decsribe,r = df['HWUSUAL'].decsribe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,describe,desrcibe,r = df['HWUSUAL'].desrcibe(),r = df['HWUSUAL'].describe(),learnstat,correct
+lfs,method,mean,meat,r = df['HWUSUAL'].meat(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,mean,Mean,r = df['HWUSUAL'].Mean(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,mean,man,r = df['HWUSUAL'].man(),r = df['HWUSUAL'].mean(),learnstat,refused
+lfs,method,mean,man,r = df['HWUSUAL'].man(),r = df['HWUSUAL'].mean(),learnstat,refused
+lfs,method,mean,amean,r = df['HWUSUAL'].amean(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,mean,meaN,r = df['HWUSUAL'].meaN(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,mean,Mean,r = df['HWUSUAL'].Mean(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,mean,meamn,r = df['HWUSUAL'].meamn(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,mean,mesn,r = df['HWUSUAL'].mesn(),r = df['HWUSUAL'].mean(),learnstat,correct
+lfs,method,median,medin,r = df['HWUSUAL'].medin(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,mediaN,r = df['HWUSUAL'].mediaN(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,emdian,r = df['HWUSUAL'].emdian(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,medin,r = df['HWUSUAL'].medin(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,mdian,r = df['HWUSUAL'].mdian(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,mediaN,r = df['HWUSUAL'].mediaN(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,wedian,r = df['HWUSUAL'].wedian(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,mxedian,r = df['HWUSUAL'].mxedian(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,median,mediyan,r = df['HWUSUAL'].mediyan(),r = df['HWUSUAL'].median(),learnstat,correct
+lfs,method,sum,sbum,r = df['HWUSUAL'].sbum(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,usm,r = df['HWUSUAL'].usm(),r = df['HWUSUAL'].sum(),learnstat,refused
+lfs,method,sum,Sum,r = df['HWUSUAL'].Sum(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,su,r = df['HWUSUAL'].su(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,sUm,r = df['HWUSUAL'].sUm(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,Sum,r = df['HWUSUAL'].Sum(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,um,r = df['HWUSUAL'].um(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,um,r = df['HWUSUAL'].um(),r = df['HWUSUAL'].sum(),learnstat,correct
+lfs,method,sum,usm,r = df['HWUSUAL'].usm(),r = df['HWUSUAL'].sum(),learnstat,refused
+lfs,method,std,sdt,r = df['HWUSUAL'].sdt(),r = df['HWUSUAL'].std(),learnstat,refused
+lfs,method,std,stzd,r = df['HWUSUAL'].stzd(),r = df['HWUSUAL'].std(),learnstat,correct
+lfs,method,std,sTd,r = df['HWUSUAL'].sTd(),r = df['HWUSUAL'].std(),learnstat,correct
+lfs,method,std,snd,r = df['HWUSUAL'].snd(),r = df['HWUSUAL'].std(),learnstat,refused
+lfs,method,std,tsd,r = df['HWUSUAL'].tsd(),r = df['HWUSUAL'].std(),learnstat,refused
+lfs,method,std,sd,r = df['HWUSUAL'].sd(),r = df['HWUSUAL'].std(),learnstat,correct
+lfs,method,std,sTd,r = df['HWUSUAL'].sTd(),r = df['HWUSUAL'].std(),learnstat,correct
+lfs,method,std,gstd,r = df['HWUSUAL'].gstd(),r = df['HWUSUAL'].std(),learnstat,correct
+lfs,method,std,td,r = df['HWUSUAL'].td(),r = df['HWUSUAL'].std(),learnstat,correct
+lfs,method,var,tvar,r = df['HWUSUAL'].tvar(),r = df['HWUSUAL'].var(),learnstat,correct
+lfs,method,var,vaar,r = df['HWUSUAL'].vaar(),r = df['HWUSUAL'].var(),learnstat,correct
+lfs,method,var,vao,r = df['HWUSUAL'].vao(),r = df['HWUSUAL'].var(),learnstat,refused
+lfs,method,var,uvar,r = df['HWUSUAL'].uvar(),r = df['HWUSUAL'].var(),learnstat,correct
+lfs,method,var,avr,r = df['HWUSUAL'].avr(),r = df['HWUSUAL'].var(),learnstat,refused
+lfs,method,var,avr,r = df['HWUSUAL'].avr(),r = df['HWUSUAL'].var(),learnstat,refused
+lfs,method,var,vr,r = df['HWUSUAL'].vr(),r = df['HWUSUAL'].var(),learnstat,correct
+lfs,method,var,avr,r = df['HWUSUAL'].avr(),r = df['HWUSUAL'].var(),learnstat,refused
+lfs,method,var,vAr,r = df['HWUSUAL'].vAr(),r = df['HWUSUAL'].var(),learnstat,correct
+lfs,method,min,miun,r = df['HWUSUAL'].miun(),r = df['HWUSUAL'].min(),learnstat,correct
+lfs,method,min,miin,r = df['HWUSUAL'].miin(),r = df['HWUSUAL'].min(),learnstat,correct
+lfs,method,min,minn,r = df['HWUSUAL'].minn(),r = df['HWUSUAL'].min(),learnstat,correct
+lfs,method,min,imn,r = df['HWUSUAL'].imn(),r = df['HWUSUAL'].min(),learnstat,refused
+lfs,method,min,mni,r = df['HWUSUAL'].mni(),r = df['HWUSUAL'].min(),learnstat,refused
+lfs,method,min,mvin,r = df['HWUSUAL'].mvin(),r = df['HWUSUAL'].min(),learnstat,correct
+lfs,method,min,men,r = df['HWUSUAL'].men(),r = df['HWUSUAL'].min(),learnstat,refused
+lfs,method,min,mIn,r = df['HWUSUAL'].mIn(),r = df['HWUSUAL'].min(),learnstat,correct
+lfs,method,min,mn,r = df['HWUSUAL'].mn(),r = df['HWUSUAL'].min(),learnstat,correct
+lfs,method,max,mAx,r = df['HWUSUAL'].mAx(),r = df['HWUSUAL'].max(),learnstat,correct
+lfs,method,max,bax,r = df['HWUSUAL'].bax(),r = df['HWUSUAL'].max(),learnstat,refused
+lfs,method,max,mxa,r = df['HWUSUAL'].mxa(),r = df['HWUSUAL'].max(),learnstat,refused
+lfs,method,max,mx,r = df['HWUSUAL'].mx(),r = df['HWUSUAL'].max(),learnstat,correct
+lfs,method,max,mal,r = df['HWUSUAL'].mal(),r = df['HWUSUAL'].max(),learnstat,refused
+lfs,method,max,mxa,r = df['HWUSUAL'].mxa(),r = df['HWUSUAL'].max(),learnstat,refused
+lfs,method,max,maX,r = df['HWUSUAL'].maX(),r = df['HWUSUAL'].max(),learnstat,correct
+lfs,method,max,amx,r = df['HWUSUAL'].amx(),r = df['HWUSUAL'].max(),learnstat,refused
+lfs,method,max,mjx,r = df['HWUSUAL'].mjx(),r = df['HWUSUAL'].max(),learnstat,refused
+lfs,method,count,cojnt,r = df['HWUSUAL'].cojnt(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,ount,r = df['HWUSUAL'].ount(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,cobunt,r = df['HWUSUAL'].cobunt(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,sount,r = df['HWUSUAL'].sount(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,jcount,r = df['HWUSUAL'].jcount(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,cuont,r = df['HWUSUAL'].cuont(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,coiunt,r = df['HWUSUAL'].coiunt(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,coujnt,r = df['HWUSUAL'].coujnt(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,count,Count,r = df['HWUSUAL'].Count(),r = df['HWUSUAL'].count(),learnstat,correct
+lfs,method,nunique,nenique,r = df['NACE1D'].nenique(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,nunique,nuniqeu,r = df['NACE1D'].nuniqeu(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,nunique,nuniwque,r = df['NACE1D'].nuniwque(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,nunique,nuniQue,r = df['NACE1D'].nuniQue(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,nunique,nuniquE,r = df['NACE1D'].nuniquE(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,nunique,nuniquye,r = df['NACE1D'].nuniquye(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,nunique,tunique,r = df['NACE1D'].tunique(),r = df['NACE1D'].nunique(),learnstat,refused
+lfs,method,nunique,kunique,r = df['NACE1D'].kunique(),r = df['NACE1D'].nunique(),learnstat,refused
+lfs,method,nunique,nunoque,r = df['NACE1D'].nunoque(),r = df['NACE1D'].nunique(),learnstat,correct
+lfs,method,unique,nique,r = df['NACE1D'].nique(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,uniquce,r = df['NACE1D'].uniquce(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,uniqe,r = df['NACE1D'].uniqe(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,unpque,r = df['NACE1D'].unpque(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,uniue,r = df['NACE1D'].uniue(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,gunique,r = df['NACE1D'].gunique(),r = df['NACE1D'].unique(),learnstat,refused
+lfs,method,unique,uniquue,r = df['NACE1D'].uniquue(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,uniquE,r = df['NACE1D'].uniquE(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,unique,uniqae,r = df['NACE1D'].uniqae(),r = df['NACE1D'].unique(),learnstat,correct
+lfs,method,value_counts,value_counst,r = df['NACE1D'].value_counst(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,valuecounts,r = df['NACE1D'].valuecounts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,value_counzts,r = df['NACE1D'].value_counzts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,valuE_counts,r = df['NACE1D'].valuE_counts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,value_counst,r = df['NACE1D'].value_counst(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,valuecounts,r = df['NACE1D'].valuecounts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,value_cohnts,r = df['NACE1D'].value_cohnts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,valie_counts,r = df['NACE1D'].valie_counts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,value_counts,valume_counts,r = df['NACE1D'].valume_counts(),r = df['NACE1D'].value_counts(),learnstat,correct
+lfs,method,head,ead,r = df['HWUSUAL'].ead(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,ehad,r = df['HWUSUAL'].ehad(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,heaa,r = df['HWUSUAL'].heaa(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,ead,r = df['HWUSUAL'].ead(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,heAd,r = df['HWUSUAL'].heAd(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,hyead,r = df['HWUSUAL'].hyead(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,heax,r = df['HWUSUAL'].heax(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,chead,r = df['HWUSUAL'].chead(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,head,heiad,r = df['HWUSUAL'].heiad(),r = df['HWUSUAL'].head(),learnstat,correct
+lfs,method,tail,tAil,r = df['HWUSUAL'].tAil(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,gtail,r = df['HWUSUAL'].gtail(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,Tail,r = df['HWUSUAL'].Tail(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,til,r = df['HWUSUAL'].til(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,aail,r = df['HWUSUAL'].aail(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,tael,r = df['HWUSUAL'].tael(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,jtail,r = df['HWUSUAL'].jtail(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,tal,r = df['HWUSUAL'].tal(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,tail,taIl,r = df['HWUSUAL'].taIl(),r = df['HWUSUAL'].tail(),learnstat,correct
+lfs,method,abs,Abs,r = df['HWUSUAL'].Abs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,Abs,r = df['HWUSUAL'].Abs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,abS,r = df['HWUSUAL'].abS(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,asbs,r = df['HWUSUAL'].asbs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,abqs,r = df['HWUSUAL'].abqs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,as,r = df['HWUSUAL'].as(),r = df['HWUSUAL'].abs(),learnstat,refused
+lfs,method,abs,Abs,r = df['HWUSUAL'].Abs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,fabs,r = df['HWUSUAL'].fabs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,abs,bs,r = df['HWUSUAL'].bs(),r = df['HWUSUAL'].abs(),learnstat,correct
+lfs,method,round,roufd,r = df['HWUSUAL'].roufd(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,roend,r = df['HWUSUAL'].roend(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,roud,r = df['HWUSUAL'].roud(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,roun,r = df['HWUSUAL'].roun(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,rounD,r = df['HWUSUAL'].rounD(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,jound,r = df['HWUSUAL'].jound(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,orund,r = df['HWUSUAL'].orund(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,Round,r = df['HWUSUAL'].Round(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,round,vound,r = df['HWUSUAL'].vound(),r = df['HWUSUAL'].round(),learnstat,correct
+lfs,method,cumsum,cuemsum,r = df['HWUSUAL'].cuemsum(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,Cumsum,r = df['HWUSUAL'].Cumsum(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cumsbm,r = df['HWUSUAL'].cumsbm(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cumsUm,r = df['HWUSUAL'].cumsUm(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cusum,r = df['HWUSUAL'].cusum(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cumSum,r = df['HWUSUAL'].cumSum(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cusum,r = df['HWUSUAL'].cusum(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cumsu,r = df['HWUSUAL'].cumsu(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,cumsum,cumSum,r = df['HWUSUAL'].cumSum(),r = df['HWUSUAL'].cumsum(),learnstat,correct
+lfs,method,quantile,quAntile,r = df['HWUSUAL'].quAntile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,qantile,r = df['HWUSUAL'].qantile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,qunatile,r = df['HWUSUAL'].qunatile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,quanitle,r = df['HWUSUAL'].quanitle(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,qukntile,r = df['HWUSUAL'].qukntile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,quanutile,r = df['HWUSUAL'].quanutile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,uqantile,r = df['HWUSUAL'].uqantile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,quantIle,r = df['HWUSUAL'].quantIle(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,quantile,qxuantile,r = df['HWUSUAL'].qxuantile(0.9),r = df['HWUSUAL'].quantile(0.9),learnstat,correct
+lfs,method,idxmax,idxmyx,r = df['HWUSUAL'].idxmyx(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,ixdmax,r = df['HWUSUAL'].ixdmax(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,idxma,r = df['HWUSUAL'].idxma(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,ixdmax,r = df['HWUSUAL'].ixdmax(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,idxmacx,r = df['HWUSUAL'].idxmacx(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,idxmaX,r = df['HWUSUAL'].idxmaX(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,idxmAx,r = df['HWUSUAL'].idxmAx(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,idxmlax,r = df['HWUSUAL'].idxmlax(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmax,idmax,r = df['HWUSUAL'].idmax(),r = df['HWUSUAL'].idxmax(),learnstat,correct
+lfs,method,idxmin,idomin,r = df['HWUSUAL'].idomin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,Idxmin,r = df['HWUSUAL'].Idxmin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,kidxmin,r = df['HWUSUAL'].kidxmin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,ixdmin,r = df['HWUSUAL'].ixdmin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,idxjin,r = df['HWUSUAL'].idxjin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,ixdmin,r = df['HWUSUAL'].ixdmin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,idxin,r = df['HWUSUAL'].idxin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,idxmiN,r = df['HWUSUAL'].idxmiN(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,idxmin,ixmin,r = df['HWUSUAL'].ixmin(),r = df['HWUSUAL'].idxmin(),learnstat,correct
+lfs,method,isna,isn,r = df['HWUSUAL'].isn(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,isNa,r = df['HWUSUAL'].isNa(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,tsna,r = df['HWUSUAL'].tsna(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,sisna,r = df['HWUSUAL'].sisna(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,isne,r = df['HWUSUAL'].isne(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,isn,r = df['HWUSUAL'].isn(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,ilna,r = df['HWUSUAL'].ilna(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,zisna,r = df['HWUSUAL'].zisna(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,isna,isa,r = df['HWUSUAL'].isa(),r = df['HWUSUAL'].isna(),learnstat,correct
+lfs,method,sort_values,srot_values,r = df['HWUSUAL'].srot_values(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sort_valueS,r = df['HWUSUAL'].sort_valueS(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sort_alues,r = df['HWUSUAL'].sort_alues(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sorg_values,r = df['HWUSUAL'].sorg_values(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sortvalues,r = df['HWUSUAL'].sortvalues(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sor_values,r = df['HWUSUAL'].sor_values(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,snort_values,r = df['HWUSUAL'].snort_values(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sortValues,r = df['HWUSUAL'].sortValues(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,sort_values,sortvalues,r = df['HWUSUAL'].sortvalues(),r = df['HWUSUAL'].sort_values(),learnstat,correct
+lfs,method,rank,rAnk,r = df['HWUSUAL'].rAnk(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,Rank,r = df['HWUSUAL'].Rank(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,rnak,r = df['HWUSUAL'].rnak(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,rakn,r = df['HWUSUAL'].rakn(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,arnk,r = df['HWUSUAL'].arnk(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,ruank,r = df['HWUSUAL'].ruank(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,rahnk,r = df['HWUSUAL'].rahnk(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,rank,ank,r = df['HWUSUAL'].ank(),r = df['HWUSUAL'].rank(),learnstat,refused
+lfs,method,rank,ranK,r = df['HWUSUAL'].ranK(),r = df['HWUSUAL'].rank(),learnstat,correct
+lfs,method,mode,modE,r = df['NACE1D'].modE(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,qmode,r = df['NACE1D'].qmode(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,modbe,r = df['NACE1D'].modbe(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,mlode,r = df['NACE1D'].mlode(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,kmode,r = df['NACE1D'].kmode(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,mozde,r = df['NACE1D'].mozde(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,modye,r = df['NACE1D'].modye(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,move,r = df['NACE1D'].move(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mode,mOde,r = df['NACE1D'].mOde(),r = df['NACE1D'].mode(),learnstat,correct
+lfs,method,mod,mOd,r = df['HWUSUAL'].mOd(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,method,mod,mo,r = df['HWUSUAL'].mo(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,method,mod,moid,r = df['HWUSUAL'].moid(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,method,mod,mo,r = df['HWUSUAL'].mo(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,method,mod,mo,r = df['HWUSUAL'].mo(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,method,mod,mdo,r = df['HWUSUAL'].mdo(2),r = df['HWUSUAL'].mod(2),learnstat,refused
+lfs,method,mod,Mod,r = df['HWUSUAL'].Mod(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,method,mod,omd,r = df['HWUSUAL'].omd(2),r = df['HWUSUAL'].mod(2),learnstat,refused
+lfs,method,mod,mo,r = df['HWUSUAL'].mo(2),r = df['HWUSUAL'].mod(2),learnstat,correct
+lfs,keyword,normalize,normlaize,r = df['NACE1D'].value_counts(normlaize=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,noralize,r = df['NACE1D'].value_counts(noralize=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,normalizye,r = df['NACE1D'].value_counts(normalizye=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,normalzze,r = df['NACE1D'].value_counts(normalzze=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,normalfize,r = df['NACE1D'].value_counts(normalfize=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,nromalize,r = df['NACE1D'].value_counts(nromalize=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,onrmalize,r = df['NACE1D'].value_counts(onrmalize=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,nomralize,r = df['NACE1D'].value_counts(nomralize=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,normalize,normalizE,r = df['NACE1D'].value_counts(normalizE=True),r = df['NACE1D'].value_counts(normalize=True),learnstat,correct
+lfs,keyword,ascending,ascepding,r = df['HWUSUAL'].sort_values(ascepding=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,aScending,r = df['HWUSUAL'].sort_values(aScending=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,asceneding,r = df['HWUSUAL'].sort_values(asceneding=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,ascendting,r = df['HWUSUAL'].sort_values(ascendting=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,alcending,r = df['HWUSUAL'].sort_values(alcending=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,aScending,r = df['HWUSUAL'].sort_values(aScending=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,ascening,r = df['HWUSUAL'].sort_values(ascening=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,qascending,r = df['HWUSUAL'].sort_values(qascending=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,ascending,acending,r = df['HWUSUAL'].sort_values(acending=False),r = df['HWUSUAL'].sort_values(ascending=False),learnstat,correct
+lfs,keyword,decimals,deimals,r = df['HWUSUAL'].round(deimals=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,decimalS,r = df['HWUSUAL'].round(decimalS=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,dkecimals,r = df['HWUSUAL'].round(dkecimals=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,vdecimals,r = df['HWUSUAL'].round(vdecimals=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,derimals,r = df['HWUSUAL'].round(derimals=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,deCimals,r = df['HWUSUAL'].round(deCimals=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,decimaLs,r = df['HWUSUAL'].round(decimaLs=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,decImals,r = df['HWUSUAL'].round(decImals=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,decimals,decimlas,r = df['HWUSUAL'].round(decimlas=1),r = df['HWUSUAL'].round(decimals=1),learnstat,correct
+lfs,keyword,ddof,dodf,r = df['HWUSUAL'].std(dodf=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,ddgof,r = df['HWUSUAL'].std(ddgof=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,Ddof,r = df['HWUSUAL'].std(Ddof=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,ddf,r = df['HWUSUAL'].std(ddf=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,ddfo,r = df['HWUSUAL'].std(ddfo=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,mdof,r = df['HWUSUAL'].std(mdof=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,ddOf,r = df['HWUSUAL'].std(ddOf=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,ddotf,r = df['HWUSUAL'].std(ddotf=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,ddof,cddof,r = df['HWUSUAL'].std(cddof=0),r = df['HWUSUAL'].std(ddof=0),learnstat,correct
+lfs,keyword,skipna,skicna,r = df['HWUSUAL'].mean(skicna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,skiPna,r = df['HWUSUAL'].mean(skiPna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,sbkipna,r = df['HWUSUAL'].mean(sbkipna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,Skipna,r = df['HWUSUAL'].mean(Skipna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,skipan,r = df['HWUSUAL'].mean(skipan=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,pskipna,r = df['HWUSUAL'].mean(pskipna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,hkipna,r = df['HWUSUAL'].mean(hkipna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,skIpna,r = df['HWUSUAL'].mean(skIpna=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,skipna,skipnla,r = df['HWUSUAL'].mean(skipnla=False),r = df['HWUSUAL'].mean(skipna=False),learnstat,correct
+lfs,keyword,numeric_only,numericOnly,r = df.mean(numericOnly=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,numric_only,r = df.mean(numric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,nueric_only,r = df.mean(nueric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,numreric_only,r = df.mean(numreric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,fumeric_only,r = df.mean(fumeric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,numericOnly,r = df.mean(numericOnly=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,numeri_conly,r = df.mean(numeri_conly=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,numerc_only,r = df.mean(numerc_only=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,numeric_only,numric_only,r = df.mean(numric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+lfs,keyword,dropna,dropn,r = df['NACE1D'].value_counts(dropn=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,dtropna,r = df['NACE1D'].value_counts(dtropna=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,dropnA,r = df['NACE1D'].value_counts(dropnA=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,ydropna,r = df['NACE1D'].value_counts(ydropna=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,drona,r = df['NACE1D'].value_counts(drona=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,dropca,r = df['NACE1D'].value_counts(dropca=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,droPna,r = df['NACE1D'].value_counts(droPna=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,dronpa,r = df['NACE1D'].value_counts(dronpa=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,dropna,dropNa,r = df['NACE1D'].value_counts(dropNa=False),r = df['NACE1D'].value_counts(dropna=False),learnstat,correct
+lfs,keyword,percentiles,percenthles,"r = df['HWUSUAL'].describe(percenthles=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,psercentiles,"r = df['HWUSUAL'].describe(psercentiles=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,ptercentiles,"r = df['HWUSUAL'].describe(ptercentiles=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,percentils,"r = df['HWUSUAL'].describe(percentils=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,percenctiles,"r = df['HWUSUAL'].describe(percenctiles=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,percentilse,"r = df['HWUSUAL'].describe(percentilse=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,perentiles,"r = df['HWUSUAL'].describe(perentiles=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,percentilnes,"r = df['HWUSUAL'].describe(percentilnes=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+lfs,keyword,percentiles,pebrcentiles,"r = df['HWUSUAL'].describe(pebrcentiles=[0.1, 0.9])","r = df['HWUSUAL'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,column,geo,gey,r = df['gey'],r = df['geo'],learnstat,refused
+indicator,column,geo,gyeo,r = df['gyeo'],r = df['geo'],learnstat,correct
+indicator,column,geo,go,r = df['go'],r = df['geo'],learnstat,correct
+indicator,column,geo,ego,r = df['ego'],r = df['geo'],learnstat,refused
+indicator,column,geo,gem,r = df['gem'],r = df['geo'],learnstat,refused
+indicator,column,geo,goe,r = df['goe'],r = df['geo'],learnstat,refused
+indicator,column,geo,goe,r = df['goe'],r = df['geo'],learnstat,refused
+indicator,column,geo,go,r = df['go'],r = df['geo'],learnstat,correct
+indicator,column,geo,tgeo,r = df['tgeo'],r = df['geo'],learnstat,correct
+indicator,column,indicator,indictaor,r = df['indictaor'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,indicato,r = df['indicato'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,indiactor,r = df['indiactor'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,indIcator,r = df['indIcator'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,nidicator,r = df['nidicator'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,injicator,r = df['injicator'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,inndicator,r = df['inndicator'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,indicato,r = df['indicato'],r = df['indicator'],learnstat,correct
+indicator,column,indicator,indicatocr,r = df['indicatocr'],r = df['indicator'],learnstat,correct
+indicator,column,unit,uit,r = df['uit'],r = df['unit'],learnstat,correct
+indicator,column,unit,nuit,r = df['nuit'],r = df['unit'],learnstat,correct
+indicator,column,unit,ungit,r = df['ungit'],r = df['unit'],learnstat,correct
+indicator,column,unit,uNit,r = df['uNit'],r = df['unit'],learnstat,correct
+indicator,column,unit,unIt,r = df['unIt'],r = df['unit'],learnstat,correct
+indicator,column,unit,lnit,r = df['lnit'],r = df['unit'],learnstat,correct
+indicator,column,unit,nuit,r = df['nuit'],r = df['unit'],learnstat,correct
+indicator,column,unit,uniT,r = df['uniT'],r = df['unit'],learnstat,correct
+indicator,column,unit,Unit,r = df['Unit'],r = df['unit'],learnstat,correct
+indicator,column,y2015,y2j15,r = df['y2j15'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,2y015,r = df['2y015'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,y215,r = df['y215'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,y205,r = df['y205'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,y205,r = df['y205'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,y20y15,r = df['y20y15'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,Y2015,r = df['Y2015'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,Y2015,r = df['Y2015'],r = df['y2015'],learnstat,correct
+indicator,column,y2015,Y2015,r = df['Y2015'],r = df['y2015'],learnstat,correct
+indicator,column,y2016,hy2016,r = df['hy2016'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,y2106,r = df['y2106'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,y2106,r = df['y2106'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,Y2016,r = df['Y2016'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,y016,r = df['y016'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,yk016,r = df['yk016'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,Y2016,r = df['Y2016'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,y216,r = df['y216'],r = df['y2016'],learnstat,correct
+indicator,column,y2016,yb2016,r = df['yb2016'],r = df['y2016'],learnstat,correct
+indicator,column,y2017,y201l7,r = df['y201l7'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,y217,r = df['y217'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,y201z7,r = df['y201z7'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,y20b17,r = df['y20b17'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,my2017,r = df['my2017'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,y20g7,r = df['y20g7'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,yk017,r = df['yk017'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,Y2017,r = df['Y2017'],r = df['y2017'],learnstat,correct
+indicator,column,y2017,2017,r = df['2017'],r = df['y2017'],learnstat,correct
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],learnstat,refused
+indicator,column,y2018,2018,r = df['2018'],r = df['y2018'],learnstat,correct
+indicator,column,y2018,y2108,r = df['y2108'],r = df['y2018'],learnstat,correct
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],learnstat,refused
+indicator,column,y2018,yt018,r = df['yt018'],r = df['y2018'],learnstat,correct
+indicator,column,y2018,Y2018,r = df['Y2018'],r = df['y2018'],learnstat,correct
+indicator,column,y2018,Y2018,r = df['Y2018'],r = df['y2018'],learnstat,correct
+indicator,column,y2018,y0218,r = df['y0218'],r = df['y2018'],learnstat,correct
+indicator,column,y2018,ky2018,r = df['ky2018'],r = df['y2018'],learnstat,correct
+indicator,column,y2019,Y2019,r = df['Y2019'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,y209,r = df['y209'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,y2b19,r = df['y2b19'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,y219,r = df['y219'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,Y2019,r = df['Y2019'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,y019,r = df['y019'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,y201j,r = df['y201j'],r = df['y2019'],learnstat,refused
+indicator,column,y2019,yd019,r = df['yd019'],r = df['y2019'],learnstat,correct
+indicator,column,y2019,y201,r = df['y201'],r = df['y2019'],learnstat,refused
+indicator,column,y2020,Y2020,r = df['Y2020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,2y020,r = df['2y020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,2020,r = df['2020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,2y020,r = df['2y020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,Y2020,r = df['Y2020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,y20c0,r = df['y20c0'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,ys2020,r = df['ys2020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,Y2020,r = df['Y2020'],r = df['y2020'],learnstat,correct
+indicator,column,y2020,y020,r = df['y020'],r = df['y2020'],learnstat,correct
+indicator,column,y2021,y2z21,r = df['y2z21'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,Y2021,r = df['Y2021'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,y2201,r = df['y2201'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,2y021,r = df['2y021'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,y202,r = df['y202'],r = df['y2021'],learnstat,refused
+indicator,column,y2021,y2u021,r = df['y2u021'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,y2q21,r = df['y2q21'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,y20b21,r = df['y20b21'],r = df['y2021'],learnstat,correct
+indicator,column,y2021,y20a21,r = df['y20a21'],r = df['y2021'],learnstat,correct
+indicator,column,y2022,2022,r = df['2022'],r = df['y2022'],learnstat,correct
+indicator,column,y2022,y202,r = df['y202'],r = df['y2022'],learnstat,refused
+indicator,column,y2022,y202c2,r = df['y202c2'],r = df['y2022'],learnstat,correct
+indicator,column,y2022,y2i22,r = df['y2i22'],r = df['y2022'],learnstat,correct
+indicator,column,y2022,y0222,r = df['y0222'],r = df['y2022'],learnstat,correct
+indicator,column,y2022,2y022,r = df['2y022'],r = df['y2022'],learnstat,correct
+indicator,column,y2022,y202t2,r = df['y202t2'],r = df['y2022'],learnstat,correct
+indicator,column,y2022,y202g,r = df['y202g'],r = df['y2022'],learnstat,refused
+indicator,column,y2022,yt022,r = df['yt022'],r = df['y2022'],learnstat,correct
+indicator,column,y2023,uy2023,r = df['uy2023'],r = df['y2023'],learnstat,correct
+indicator,column,y2023,y203,r = df['y203'],r = df['y2023'],learnstat,correct
+indicator,column,y2023,y223,r = df['y223'],r = df['y2023'],learnstat,correct
+indicator,column,y2023,y2s023,r = df['y2s023'],r = df['y2023'],learnstat,correct
+indicator,column,y2023,qy2023,r = df['qy2023'],r = df['y2023'],learnstat,correct
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],learnstat,refused
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],learnstat,refused
+indicator,column,y2023,Y2023,r = df['Y2023'],r = df['y2023'],learnstat,correct
+indicator,column,y2023,yj2023,r = df['yj2023'],r = df['y2023'],learnstat,correct
+indicator,column,y2024,ye024,r = df['ye024'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,y20v4,r = df['y20v4'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,Y2024,r = df['Y2024'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,y2w24,r = df['y2w24'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,y224,r = df['y224'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,y024,r = df['y024'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,t2024,r = df['t2024'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,Y2024,r = df['Y2024'],r = df['y2024'],learnstat,correct
+indicator,column,y2024,y20i4,r = df['y20i4'],r = df['y2024'],learnstat,correct
+indicator,method,groupby,roupby,r = df.roupby('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,groUpby,r = df.groUpby('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,grocpby,r = df.grocpby('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,grxupby,r = df.grxupby('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,grobpby,r = df.grobpby('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,ogroupby,r = df.ogroupby('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,groupy,r = df.groupy('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,groupbk,r = df.groupbk('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,groupby,groubpy,r = df.groubpy('indicator')['y2024'].mean(),r = df.groupby('indicator')['y2024'].mean(),learnstat,correct
+indicator,method,describe,edscribe,r = df['y2024'].edscribe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,desicribe,r = df['y2024'].desicribe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,describge,r = df['y2024'].describge(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,desribe,r = df['y2024'].desribe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,descirbe,r = df['y2024'].descirbe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,dmescribe,r = df['y2024'].dmescribe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,cescribe,r = df['y2024'].cescribe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,describf,r = df['y2024'].describf(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,describe,decribe,r = df['y2024'].decribe(),r = df['y2024'].describe(),learnstat,correct
+indicator,method,mean,oean,r = df['y2024'].oean(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,aean,r = df['y2024'].aean(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,man,r = df['y2024'].man(),r = df['y2024'].mean(),learnstat,refused
+indicator,method,mean,meaN,r = df['y2024'].meaN(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,mgean,r = df['y2024'].mgean(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,Mean,r = df['y2024'].Mean(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,mejn,r = df['y2024'].mejn(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,mdean,r = df['y2024'].mdean(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,mean,meao,r = df['y2024'].meao(),r = df['y2024'].mean(),learnstat,correct
+indicator,method,median,mdeian,r = df['y2024'].mdeian(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,xmedian,r = df['y2024'].xmedian(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,qedian,r = df['y2024'].qedian(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,mednan,r = df['y2024'].mednan(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,medIan,r = df['y2024'].medIan(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,medina,r = df['y2024'].medina(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,edian,r = df['y2024'].edian(),r = df['y2024'].median(),learnstat,correct
+indicator,method,median,medan,r = df['y2024'].medan(),r = df['y2024'].median(),learnstat,refused
+indicator,method,median,medifn,r = df['y2024'].medifn(),r = df['y2024'].median(),learnstat,correct
+indicator,method,sum,nsum,r = df['y2024'].nsum(),r = df['y2024'].sum(),learnstat,correct
+indicator,method,sum,suM,r = df['y2024'].suM(),r = df['y2024'].sum(),learnstat,correct
+indicator,method,sum,svum,r = df['y2024'].svum(),r = df['y2024'].sum(),learnstat,correct
+indicator,method,sum,uum,r = df['y2024'].uum(),r = df['y2024'].sum(),learnstat,refused
+indicator,method,sum,snm,r = df['y2024'].snm(),r = df['y2024'].sum(),learnstat,refused
+indicator,method,sum,usm,r = df['y2024'].usm(),r = df['y2024'].sum(),learnstat,refused
+indicator,method,sum,smu,r = df['y2024'].smu(),r = df['y2024'].sum(),learnstat,refused
+indicator,method,sum,Sum,r = df['y2024'].Sum(),r = df['y2024'].sum(),learnstat,correct
+indicator,method,sum,suf,r = df['y2024'].suf(),r = df['y2024'].sum(),learnstat,refused
+indicator,method,std,Std,r = df['y2024'].Std(),r = df['y2024'].std(),learnstat,correct
+indicator,method,std,ktd,r = df['y2024'].ktd(),r = df['y2024'].std(),learnstat,refused
+indicator,method,std,stp,r = df['y2024'].stp(),r = df['y2024'].std(),learnstat,refused
+indicator,method,std,tsd,r = df['y2024'].tsd(),r = df['y2024'].std(),learnstat,refused
+indicator,method,std,Std,r = df['y2024'].Std(),r = df['y2024'].std(),learnstat,correct
+indicator,method,std,stD,r = df['y2024'].stD(),r = df['y2024'].std(),learnstat,correct
+indicator,method,std,stid,r = df['y2024'].stid(),r = df['y2024'].std(),learnstat,correct
+indicator,method,std,sytd,r = df['y2024'].sytd(),r = df['y2024'].std(),learnstat,correct
+indicator,method,std,tsd,r = df['y2024'].tsd(),r = df['y2024'].std(),learnstat,refused
+indicator,method,var,vdar,r = df['y2024'].vdar(),r = df['y2024'].var(),learnstat,correct
+indicator,method,var,vae,r = df['y2024'].vae(),r = df['y2024'].var(),learnstat,refused
+indicator,method,var,ar,r = df['y2024'].ar(),r = df['y2024'].var(),learnstat,correct
+indicator,method,var,svar,r = df['y2024'].svar(),r = df['y2024'].var(),learnstat,correct
+indicator,method,var,ar,r = df['y2024'].ar(),r = df['y2024'].var(),learnstat,correct
+indicator,method,var,vr,r = df['y2024'].vr(),r = df['y2024'].var(),learnstat,correct
+indicator,method,var,vaR,r = df['y2024'].vaR(),r = df['y2024'].var(),learnstat,correct
+indicator,method,var,vra,r = df['y2024'].vra(),r = df['y2024'].var(),learnstat,refused
+indicator,method,var,vaR,r = df['y2024'].vaR(),r = df['y2024'].var(),learnstat,correct
+indicator,method,min,moin,r = df['y2024'].moin(),r = df['y2024'].min(),learnstat,correct
+indicator,method,min,mip,r = df['y2024'].mip(),r = df['y2024'].min(),learnstat,refused
+indicator,method,min,in,r = df['y2024'].in(),r = df['y2024'].min(),learnstat,refused
+indicator,method,min,in,r = df['y2024'].in(),r = df['y2024'].min(),learnstat,refused
+indicator,method,min,mni,r = df['y2024'].mni(),r = df['y2024'].min(),learnstat,refused
+indicator,method,min,mIn,r = df['y2024'].mIn(),r = df['y2024'].min(),learnstat,correct
+indicator,method,min,miun,r = df['y2024'].miun(),r = df['y2024'].min(),learnstat,correct
+indicator,method,min,bmin,r = df['y2024'].bmin(),r = df['y2024'].min(),learnstat,correct
+indicator,method,min,iin,r = df['y2024'].iin(),r = df['y2024'].min(),learnstat,refused
+indicator,method,max,mxa,r = df['y2024'].mxa(),r = df['y2024'].max(),learnstat,refused
+indicator,method,max,mx,r = df['y2024'].mx(),r = df['y2024'].max(),learnstat,correct
+indicator,method,max,maX,r = df['y2024'].maX(),r = df['y2024'].max(),learnstat,correct
+indicator,method,max,ma,r = df['y2024'].ma(),r = df['y2024'].max(),learnstat,refused
+indicator,method,max,vmax,r = df['y2024'].vmax(),r = df['y2024'].max(),learnstat,correct
+indicator,method,max,ax,r = df['y2024'].ax(),r = df['y2024'].max(),learnstat,correct
+indicator,method,max,ax,r = df['y2024'].ax(),r = df['y2024'].max(),learnstat,correct
+indicator,method,max,mat,r = df['y2024'].mat(),r = df['y2024'].max(),learnstat,refused
+indicator,method,max,myax,r = df['y2024'].myax(),r = df['y2024'].max(),learnstat,correct
+indicator,method,count,couni,r = df['y2024'].couni(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,counvt,r = df['y2024'].counvt(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,Count,r = df['y2024'].Count(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,counT,r = df['y2024'].counT(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,cuont,r = df['y2024'].cuont(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,cunt,r = df['y2024'].cunt(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,cojnt,r = df['y2024'].cojnt(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,coiunt,r = df['y2024'].coiunt(),r = df['y2024'].count(),learnstat,correct
+indicator,method,count,cognt,r = df['y2024'].cognt(),r = df['y2024'].count(),learnstat,correct
+indicator,method,nunique,rnunique,r = df['indicator'].rnunique(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nUnique,r = df['indicator'].nUnique(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nnuique,r = df['indicator'].nnuique(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nunwque,r = df['indicator'].nunwque(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nuNique,r = df['indicator'].nuNique(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nuniue,r = df['indicator'].nuniue(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nuniue,r = df['indicator'].nuniue(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nuniue,r = df['indicator'].nuniue(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,nunique,nnuique,r = df['indicator'].nnuique(),r = df['indicator'].nunique(),learnstat,correct
+indicator,method,unique,uniqeu,r = df['indicator'].uniqeu(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,nuique,r = df['indicator'].nuique(),r = df['indicator'].unique(),learnstat,refused
+indicator,method,unique,uvique,r = df['indicator'].uvique(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,uniquue,r = df['indicator'].uniquue(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,usique,r = df['indicator'].usique(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,uniqe,r = df['indicator'].uniqe(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,unIque,r = df['indicator'].unIque(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,uNique,r = df['indicator'].uNique(),r = df['indicator'].unique(),learnstat,correct
+indicator,method,unique,wunique,r = df['indicator'].wunique(),r = df['indicator'].unique(),learnstat,refused
+indicator,method,value_counts,lalue_counts,r = df['indicator'].lalue_counts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,vAlue_counts,r = df['indicator'].vAlue_counts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,avlue_counts,r = df['indicator'].avlue_counts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,alue_counts,r = df['indicator'].alue_counts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,valueh_counts,r = df['indicator'].valueh_counts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,value_conuts,r = df['indicator'].value_conuts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,vaue_counts,r = df['indicator'].vaue_counts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,valuec_ounts,r = df['indicator'].valuec_ounts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,value_counts,value_couNts,r = df['indicator'].value_couNts(),r = df['indicator'].value_counts(),learnstat,correct
+indicator,method,head,ohead,r = df['y2024'].ohead(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,hed,r = df['y2024'].hed(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,heda,r = df['y2024'].heda(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,Head,r = df['y2024'].Head(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,heyad,r = df['y2024'].heyad(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,haed,r = df['y2024'].haed(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,Head,r = df['y2024'].Head(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,heod,r = df['y2024'].heod(),r = df['y2024'].head(),learnstat,correct
+indicator,method,head,heda,r = df['y2024'].heda(),r = df['y2024'].head(),learnstat,correct
+indicator,method,tail,twail,r = df['y2024'].twail(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,Tail,r = df['y2024'].Tail(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,trail,r = df['y2024'].trail(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,tali,r = df['y2024'].tali(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,tali,r = df['y2024'].tali(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,bail,r = df['y2024'].bail(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,tai,r = df['y2024'].tai(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,tacil,r = df['y2024'].tacil(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,tail,tzil,r = df['y2024'].tzil(),r = df['y2024'].tail(),learnstat,correct
+indicator,method,abs,abi,r = df['y2024'].abi(),r = df['y2024'].abs(),learnstat,refused
+indicator,method,abs,ajs,r = df['y2024'].ajs(),r = df['y2024'].abs(),learnstat,refused
+indicator,method,abs,abS,r = df['y2024'].abS(),r = df['y2024'].abs(),learnstat,correct
+indicator,method,abs,mabs,r = df['y2024'].mabs(),r = df['y2024'].abs(),learnstat,correct
+indicator,method,abs,Abs,r = df['y2024'].Abs(),r = df['y2024'].abs(),learnstat,correct
+indicator,method,abs,aBs,r = df['y2024'].aBs(),r = df['y2024'].abs(),learnstat,correct
+indicator,method,abs,tbs,r = df['y2024'].tbs(),r = df['y2024'].abs(),learnstat,refused
+indicator,method,abs,asb,r = df['y2024'].asb(),r = df['y2024'].abs(),learnstat,refused
+indicator,method,abs,as,r = df['y2024'].as(),r = df['y2024'].abs(),learnstat,refused
+indicator,method,round,robnd,r = df['y2024'].robnd(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,ground,r = df['y2024'].ground(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,rounD,r = df['y2024'].rounD(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,rounD,r = df['y2024'].rounD(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,mound,r = df['y2024'].mound(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,orund,r = df['y2024'].orund(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,roand,r = df['y2024'].roand(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,rOund,r = df['y2024'].rOund(),r = df['y2024'].round(),learnstat,correct
+indicator,method,round,rOund,r = df['y2024'].rOund(),r = df['y2024'].round(),learnstat,correct
+indicator,method,cumsum,cmsum,r = df['y2024'].cmsum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,cumusm,r = df['y2024'].cumusm(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,humsum,r = df['y2024'].humsum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,cusmum,r = df['y2024'].cusmum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,cumsrum,r = df['y2024'].cumsrum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,cumSum,r = df['y2024'].cumSum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,cmusum,r = df['y2024'].cmusum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,ucmsum,r = df['y2024'].ucmsum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,cumsum,cumum,r = df['y2024'].cumum(),r = df['y2024'].cumsum(),learnstat,correct
+indicator,method,quantile,quantilp,r = df['y2024'].quantilp(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,quantil,r = df['y2024'].quantil(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,qauntile,r = df['y2024'].qauntile(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,quantiLe,r = df['y2024'].quantiLe(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,quantil,r = df['y2024'].quantil(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,quantiLe,r = df['y2024'].quantiLe(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,quantil,r = df['y2024'].quantil(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,quantil,r = df['y2024'].quantil(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,quantile,uantile,r = df['y2024'].uantile(0.9),r = df['y2024'].quantile(0.9),learnstat,correct
+indicator,method,idxmax,idexmax,r = df['y2024'].idexmax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,ijdxmax,r = df['y2024'].ijdxmax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,idxjax,r = df['y2024'].idxjax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,idxmap,r = df['y2024'].idxmap(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,ixmax,r = df['y2024'].ixmax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,idmxax,r = df['y2024'].idmxax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,idsmax,r = df['y2024'].idsmax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,idixmax,r = df['y2024'].idixmax(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmax,idxmx,r = df['y2024'].idxmx(),r = df['y2024'].idxmax(),learnstat,correct
+indicator,method,idxmin,idxmni,r = df['y2024'].idxmni(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,ixdmin,r = df['y2024'].ixdmin(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,isdxmin,r = df['y2024'].isdxmin(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,iDxmin,r = df['y2024'].iDxmin(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,idxmmn,r = df['y2024'].idxmmn(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,dixmin,r = df['y2024'].dixmin(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,idxmxn,r = df['y2024'].idxmxn(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,ixdmin,r = df['y2024'].ixdmin(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,idxmin,idXmin,r = df['y2024'].idXmin(),r = df['y2024'].idxmin(),learnstat,correct
+indicator,method,isna,isan,r = df['y2024'].isan(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,isan,r = df['y2024'].isan(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,sna,r = df['y2024'].sna(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,isnz,r = df['y2024'].isnz(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,ina,r = df['y2024'].ina(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,insa,r = df['y2024'].insa(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,iSna,r = df['y2024'].iSna(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,iSna,r = df['y2024'].iSna(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,isna,qisna,r = df['y2024'].qisna(),r = df['y2024'].isna(),learnstat,correct
+indicator,method,sort_values,srt_values,r = df['y2024'].srt_values(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,seort_values,r = df['y2024'].seort_values(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,sort_valufs,r = df['y2024'].sort_valufs(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,sotr_values,r = df['y2024'].sotr_values(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,fort_values,r = df['y2024'].fort_values(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,jsort_values,r = df['y2024'].jsort_values(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,sortvalues,r = df['y2024'].sortvalues(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,sort_value,r = df['y2024'].sort_value(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,sort_values,sorbt_values,r = df['y2024'].sorbt_values(),r = df['y2024'].sort_values(),learnstat,correct
+indicator,method,rank,rnk,r = df['y2024'].rnk(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,rakn,r = df['y2024'].rakn(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,nrank,r = df['y2024'].nrank(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,krank,r = df['y2024'].krank(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,rana,r = df['y2024'].rana(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,rangk,r = df['y2024'].rangk(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,ravk,r = df['y2024'].ravk(),r = df['y2024'].rank(),learnstat,correct
+indicator,method,rank,ank,r = df['y2024'].ank(),r = df['y2024'].rank(),learnstat,refused
+indicator,method,rank,ank,r = df['y2024'].ank(),r = df['y2024'].rank(),learnstat,refused
+indicator,method,mode,wmode,r = df['indicator'].wmode(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,moDe,r = df['indicator'].moDe(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,mlode,r = df['indicator'].mlode(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,moDe,r = df['indicator'].moDe(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,moed,r = df['indicator'].moed(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,omde,r = df['indicator'].omde(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,mole,r = df['indicator'].mole(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,modue,r = df['indicator'].modue(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mode,Mode,r = df['indicator'].Mode(),r = df['indicator'].mode(),learnstat,correct
+indicator,method,mod,moyd,r = df['y2024'].moyd(2),r = df['y2024'].mod(2),learnstat,correct
+indicator,method,mod,omd,r = df['y2024'].omd(2),r = df['y2024'].mod(2),learnstat,refused
+indicator,method,mod,moa,r = df['y2024'].moa(2),r = df['y2024'].mod(2),learnstat,refused
+indicator,method,mod,mdo,r = df['y2024'].mdo(2),r = df['y2024'].mod(2),learnstat,refused
+indicator,method,mod,mgod,r = df['y2024'].mgod(2),r = df['y2024'].mod(2),learnstat,correct
+indicator,method,mod,mo,r = df['y2024'].mo(2),r = df['y2024'].mod(2),learnstat,correct
+indicator,method,mod,mom,r = df['y2024'].mom(2),r = df['y2024'].mod(2),learnstat,refused
+indicator,method,mod,mo,r = df['y2024'].mo(2),r = df['y2024'].mod(2),learnstat,correct
+indicator,method,mod,mOd,r = df['y2024'].mOd(2),r = df['y2024'].mod(2),learnstat,correct
+indicator,keyword,normalize,normAlize,r = df['indicator'].value_counts(normAlize=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,normelize,r = df['indicator'].value_counts(normelize=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,normlaize,r = df['indicator'].value_counts(normlaize=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,nomralize,r = df['indicator'].value_counts(nomralize=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,normaliez,r = df['indicator'].value_counts(normaliez=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,normalizq,r = df['indicator'].value_counts(normalizq=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,normaize,r = df['indicator'].value_counts(normaize=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,normalizoe,r = df['indicator'].value_counts(normalizoe=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,normalize,noralize,r = df['indicator'].value_counts(noralize=True),r = df['indicator'].value_counts(normalize=True),learnstat,correct
+indicator,keyword,ascending,ascening,r = df['y2024'].sort_values(ascening=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,fscending,r = df['y2024'].sort_values(fscending=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,mascending,r = df['y2024'].sort_values(mascending=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,Ascending,r = df['y2024'].sort_values(Ascending=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,ascendign,r = df['y2024'].sort_values(ascendign=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,ascebnding,r = df['y2024'].sort_values(ascebnding=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,aScending,r = df['y2024'].sort_values(aScending=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,ascenidng,r = df['y2024'].sort_values(ascenidng=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,ascending,ascendIng,r = df['y2024'].sort_values(ascendIng=False),r = df['y2024'].sort_values(ascending=False),learnstat,correct
+indicator,keyword,decimals,decimal,r = df['y2024'].round(decimal=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,decimasl,r = df['y2024'].round(decimasl=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,deCimals,r = df['y2024'].round(deCimals=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,deczmals,r = df['y2024'].round(deczmals=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,decimaws,r = df['y2024'].round(decimaws=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,deicmals,r = df['y2024'].round(deicmals=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,edcimals,r = df['y2024'].round(edcimals=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,decimxls,r = df['y2024'].round(decimxls=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,decimals,deciyals,r = df['y2024'].round(deciyals=1),r = df['y2024'].round(decimals=1),learnstat,correct
+indicator,keyword,ddof,ddOf,r = df['y2024'].std(ddOf=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddoF,r = df['y2024'].std(ddoF=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddol,r = df['y2024'].std(ddol=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddoF,r = df['y2024'].std(ddoF=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddfo,r = df['y2024'].std(ddfo=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddoF,r = df['y2024'].std(ddoF=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddOf,r = df['y2024'].std(ddOf=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddfo,r = df['y2024'].std(ddfo=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,ddof,ddfof,r = df['y2024'].std(ddfof=0),r = df['y2024'].std(ddof=0),learnstat,correct
+indicator,keyword,skipna,skIpna,r = df['y2024'].mean(skIpna=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,sKipna,r = df['y2024'].mean(sKipna=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,sdkipna,r = df['y2024'].mean(sdkipna=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,skipnk,r = df['y2024'].mean(skipnk=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,pskipna,r = df['y2024'].mean(pskipna=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,skipa,r = df['y2024'].mean(skipa=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,skipnha,r = df['y2024'].mean(skipnha=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,skinpa,r = df['y2024'].mean(skinpa=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,skipna,skipnA,r = df['y2024'].mean(skipnA=False),r = df['y2024'].mean(skipna=False),learnstat,correct
+indicator,keyword,numeric_only,numericOnly,r = df.mean(numericOnly=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numric_only,r = df.mean(numric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numeric_onlY,r = df.mean(numeric_onlY=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numericonly,r = df.mean(numericonly=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numericonly,r = df.mean(numericonly=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numhric_only,r = df.mean(numhric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,nueric_only,r = df.mean(nueric_only=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numeric_onLy,r = df.mean(numeric_onLy=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,numeric_only,numericponly,r = df.mean(numericponly=True),r = df.mean(numeric_only=True),learnstat,correct
+indicator,keyword,dropna,droPna,r = df['indicator'].value_counts(droPna=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,drona,r = df['indicator'].value_counts(drona=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,dropya,r = df['indicator'].value_counts(dropya=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,dRopna,r = df['indicator'].value_counts(dRopna=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,rdopna,r = df['indicator'].value_counts(rdopna=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,dRopna,r = df['indicator'].value_counts(dRopna=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,droapna,r = df['indicator'].value_counts(droapna=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,dropa,r = df['indicator'].value_counts(dropa=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,dropna,dropfa,r = df['indicator'].value_counts(dropfa=False),r = df['indicator'].value_counts(dropna=False),learnstat,correct
+indicator,keyword,percentiles,percenitles,"r = df['y2024'].describe(percenitles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,percentiels,"r = df['y2024'].describe(percentiels=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,perscentiles,"r = df['y2024'].describe(perscentiles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,percetiles,"r = df['y2024'].describe(percetiles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,percentiloes,"r = df['y2024'].describe(percentiloes=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,percntiles,"r = df['y2024'].describe(percntiles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,percEntiles,"r = df['y2024'].describe(percEntiles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,percenitles,"r = df['y2024'].describe(percenitles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+indicator,keyword,percentiles,pevcentiles,"r = df['y2024'].describe(pevcentiles=[0.1, 0.9])","r = df['y2024'].describe(percentiles=[0.1, 0.9])",learnstat,correct
+survey,method,mean,meap,r = df['hours_online'].meap(),r = df['hours_online'].mean(),Best match above 0.75,wrong
+survey,method,min,man,r = df['hours_online'].man(),r = df['hours_online'].min(),Best match above 0.75,wrong
+survey,method,mode,moed,r = df['country'].moed(),r = df['country'].mode(),Best match above 0.75,wrong
+survey,method,mode,modw,r = df['country'].modw(),r = df['country'].mode(),Best match above 0.75,wrong
+lfs,method,min,men,r = df['HWUSUAL'].men(),r = df['HWUSUAL'].min(),Best match above 0.75,wrong
+lfs,method,nunique,tunique,r = df['NACE1D'].tunique(),r = df['NACE1D'].nunique(),Best match above 0.75,wrong
+lfs,method,nunique,kunique,r = df['NACE1D'].kunique(),r = df['NACE1D'].nunique(),Best match above 0.75,wrong
+lfs,method,tail,tael,r = df['HWUSUAL'].tael(),r = df['HWUSUAL'].tail(),Best match above 0.75,wrong
+lfs,method,isna,ilna,r = df['HWUSUAL'].ilna(),r = df['HWUSUAL'].isna(),Best match above 0.75,wrong
+lfs,method,mode,modE,r = df['NACE1D'].modE(),r = df['NACE1D'].mode(),Best match above 0.75,wrong
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],Best match above 0.75,wrong
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],Best match above 0.75,wrong
+indicator,column,y2018,y0218,r = df['y0218'],r = df['y2018'],Best match above 0.75,wrong
+indicator,column,y2019,y201j,r = df['y201j'],r = df['y2019'],Best match above 0.75,wrong
+indicator,column,y2019,y201,r = df['y201'],r = df['y2019'],Best match above 0.75,wrong
+indicator,column,y2021,y202,r = df['y202'],r = df['y2021'],Best match above 0.75,wrong
+indicator,column,y2022,y202,r = df['y202'],r = df['y2022'],Best match above 0.75,wrong
+indicator,column,y2022,y202g,r = df['y202g'],r = df['y2022'],Best match above 0.75,wrong
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],Best match above 0.75,wrong
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],Best match above 0.75,wrong
+indicator,method,min,iin,r = df['y2024'].iin(),r = df['y2024'].min(),Best match above 0.75,wrong
+indicator,method,max,mat,r = df['y2024'].mat(),r = df['y2024'].max(),Best match above 0.75,wrong
+indicator,method,unique,nuique,r = df['indicator'].nuique(),r = df['indicator'].unique(),Best match above 0.75,wrong
+indicator,method,mode,moed,r = df['indicator'].moed(),r = df['indicator'].mode(),Best match above 0.75,wrong
+survey,method,mean,meap,r = df['hours_online'].meap(),r = df['hours_online'].mean(),difflib default (0.6),wrong
+survey,method,min,man,r = df['hours_online'].man(),r = df['hours_online'].min(),difflib default (0.6),wrong
+survey,method,abs,abn,r = df['hours_online'].abn(),r = df['hours_online'].abs(),difflib default (0.6),wrong
+survey,method,abs,ays,r = df['hours_online'].ays(),r = df['hours_online'].abs(),difflib default (0.6),wrong
+survey,method,abs,asb,r = df['hours_online'].asb(),r = df['hours_online'].abs(),difflib default (0.6),wrong
+survey,method,mode,moed,r = df['country'].moed(),r = df['country'].mode(),difflib default (0.6),wrong
+survey,method,mode,modw,r = df['country'].modw(),r = df['country'].mode(),difflib default (0.6),wrong
+lfs,method,min,men,r = df['HWUSUAL'].men(),r = df['HWUSUAL'].min(),difflib default (0.6),wrong
+lfs,method,max,mal,r = df['HWUSUAL'].mal(),r = df['HWUSUAL'].max(),difflib default (0.6),wrong
+lfs,method,nunique,tunique,r = df['NACE1D'].tunique(),r = df['NACE1D'].nunique(),difflib default (0.6),wrong
+lfs,method,nunique,kunique,r = df['NACE1D'].kunique(),r = df['NACE1D'].nunique(),difflib default (0.6),wrong
+lfs,method,tail,tael,r = df['HWUSUAL'].tael(),r = df['HWUSUAL'].tail(),difflib default (0.6),wrong
+lfs,method,isna,ilna,r = df['HWUSUAL'].ilna(),r = df['HWUSUAL'].isna(),difflib default (0.6),wrong
+lfs,method,mode,modE,r = df['NACE1D'].modE(),r = df['NACE1D'].mode(),difflib default (0.6),wrong
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],difflib default (0.6),wrong
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],difflib default (0.6),wrong
+indicator,column,y2018,y0218,r = df['y0218'],r = df['y2018'],difflib default (0.6),wrong
+indicator,column,y2019,y201j,r = df['y201j'],r = df['y2019'],difflib default (0.6),wrong
+indicator,column,y2019,y201,r = df['y201'],r = df['y2019'],difflib default (0.6),wrong
+indicator,column,y2021,y202,r = df['y202'],r = df['y2021'],difflib default (0.6),wrong
+indicator,column,y2022,y202,r = df['y202'],r = df['y2022'],difflib default (0.6),wrong
+indicator,column,y2022,y202g,r = df['y202g'],r = df['y2022'],difflib default (0.6),wrong
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],difflib default (0.6),wrong
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],difflib default (0.6),wrong
+indicator,method,min,iin,r = df['y2024'].iin(),r = df['y2024'].min(),difflib default (0.6),wrong
+indicator,method,max,mat,r = df['y2024'].mat(),r = df['y2024'].max(),difflib default (0.6),wrong
+indicator,method,unique,nuique,r = df['indicator'].nuique(),r = df['indicator'].unique(),difflib default (0.6),wrong
+indicator,method,abs,asb,r = df['y2024'].asb(),r = df['y2024'].abs(),difflib default (0.6),wrong
+indicator,method,mode,moed,r = df['indicator'].moed(),r = df['indicator'].mode(),difflib default (0.6),wrong
+survey,method,mean,meap,r = df['hours_online'].meap(),r = df['hours_online'].mean(),Always the nearest name,wrong
+survey,method,sum,sUm,r = df['hours_online'].sUm(),r = df['hours_online'].sum(),Always the nearest name,wrong
+survey,method,sum,usm,r = df['hours_online'].usm(),r = df['hours_online'].sum(),Always the nearest name,wrong
+survey,method,sum,usm,r = df['hours_online'].usm(),r = df['hours_online'].sum(),Always the nearest name,wrong
+survey,method,sum,sua,r = df['hours_online'].sua(),r = df['hours_online'].sum(),Always the nearest name,wrong
+survey,method,sum,usm,r = df['hours_online'].usm(),r = df['hours_online'].sum(),Always the nearest name,wrong
+survey,method,std,sdt,r = df['hours_online'].sdt(),r = df['hours_online'].std(),Always the nearest name,wrong
+survey,method,std,sdt,r = df['hours_online'].sdt(),r = df['hours_online'].std(),Always the nearest name,wrong
+survey,method,std,sad,r = df['hours_online'].sad(),r = df['hours_online'].std(),Always the nearest name,wrong
+survey,method,min,man,r = df['hours_online'].man(),r = df['hours_online'].min(),Always the nearest name,wrong
+survey,method,max,amx,r = df['hours_online'].amx(),r = df['hours_online'].max(),Always the nearest name,wrong
+survey,method,max,mam,r = df['hours_online'].mam(),r = df['hours_online'].max(),Always the nearest name,wrong
+survey,method,max,mxa,r = df['hours_online'].mxa(),r = df['hours_online'].max(),Always the nearest name,wrong
+survey,method,isna,isan,r = df['hours_online'].isan(),r = df['hours_online'].isna(),Always the nearest name,wrong
+survey,method,isna,isan,r = df['hours_online'].isan(),r = df['hours_online'].isna(),Always the nearest name,wrong
+survey,method,isna,isns,r = df['hours_online'].isns(),r = df['hours_online'].isna(),Always the nearest name,wrong
+survey,method,isna,sina,r = df['hours_online'].sina(),r = df['hours_online'].isna(),Always the nearest name,wrong
+survey,method,isna,isnk,r = df['hours_online'].isnk(),r = df['hours_online'].isna(),Always the nearest name,wrong
+survey,method,mode,moed,r = df['country'].moed(),r = df['country'].mode(),Always the nearest name,wrong
+survey,method,mode,modw,r = df['country'].modw(),r = df['country'].mode(),Always the nearest name,wrong
+survey,method,mod,mdo,r = df['hours_online'].mdo(2),r = df['hours_online'].mod(2),Always the nearest name,wrong
+survey,method,mod,mdo,r = df['hours_online'].mdo(2),r = df['hours_online'].mod(2),Always the nearest name,wrong
+lfs,method,sum,usm,r = df['HWUSUAL'].usm(),r = df['HWUSUAL'].sum(),Always the nearest name,wrong
+lfs,method,sum,su,r = df['HWUSUAL'].su(),r = df['HWUSUAL'].sum(),Always the nearest name,wrong
+lfs,method,sum,sUm,r = df['HWUSUAL'].sUm(),r = df['HWUSUAL'].sum(),Always the nearest name,wrong
+lfs,method,sum,usm,r = df['HWUSUAL'].usm(),r = df['HWUSUAL'].sum(),Always the nearest name,wrong
+lfs,method,std,sdt,r = df['HWUSUAL'].sdt(),r = df['HWUSUAL'].std(),Always the nearest name,wrong
+lfs,method,min,imn,r = df['HWUSUAL'].imn(),r = df['HWUSUAL'].min(),Always the nearest name,wrong
+lfs,method,min,men,r = df['HWUSUAL'].men(),r = df['HWUSUAL'].min(),Always the nearest name,wrong
+lfs,method,max,mxa,r = df['HWUSUAL'].mxa(),r = df['HWUSUAL'].max(),Always the nearest name,wrong
+lfs,method,max,mal,r = df['HWUSUAL'].mal(),r = df['HWUSUAL'].max(),Always the nearest name,wrong
+lfs,method,max,mxa,r = df['HWUSUAL'].mxa(),r = df['HWUSUAL'].max(),Always the nearest name,wrong
+lfs,method,max,maX,r = df['HWUSUAL'].maX(),r = df['HWUSUAL'].max(),Always the nearest name,wrong
+lfs,method,max,amx,r = df['HWUSUAL'].amx(),r = df['HWUSUAL'].max(),Always the nearest name,wrong
+lfs,method,nunique,tunique,r = df['NACE1D'].tunique(),r = df['NACE1D'].nunique(),Always the nearest name,wrong
+lfs,method,nunique,kunique,r = df['NACE1D'].kunique(),r = df['NACE1D'].nunique(),Always the nearest name,wrong
+lfs,method,isna,isn,r = df['HWUSUAL'].isn(),r = df['HWUSUAL'].isna(),Always the nearest name,wrong
+lfs,method,isna,isne,r = df['HWUSUAL'].isne(),r = df['HWUSUAL'].isna(),Always the nearest name,wrong
+lfs,method,isna,isn,r = df['HWUSUAL'].isn(),r = df['HWUSUAL'].isna(),Always the nearest name,wrong
+lfs,method,isna,ilna,r = df['HWUSUAL'].ilna(),r = df['HWUSUAL'].isna(),Always the nearest name,wrong
+lfs,method,mode,modE,r = df['NACE1D'].modE(),r = df['NACE1D'].mode(),Always the nearest name,wrong
+lfs,method,mod,mdo,r = df['HWUSUAL'].mdo(2),r = df['HWUSUAL'].mod(2),Always the nearest name,wrong
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],Always the nearest name,wrong
+indicator,column,y2018,y2081,r = df['y2081'],r = df['y2018'],Always the nearest name,wrong
+indicator,column,y2019,y201j,r = df['y201j'],r = df['y2019'],Always the nearest name,wrong
+indicator,column,y2019,y201,r = df['y201'],r = df['y2019'],Always the nearest name,wrong
+indicator,column,y2021,y2201,r = df['y2201'],r = df['y2021'],Always the nearest name,wrong
+indicator,column,y2021,y202,r = df['y202'],r = df['y2021'],Always the nearest name,wrong
+indicator,column,y2022,y202,r = df['y202'],r = df['y2022'],Always the nearest name,wrong
+indicator,column,y2022,y202g,r = df['y202g'],r = df['y2022'],Always the nearest name,wrong
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],Always the nearest name,wrong
+indicator,column,y2023,y2032,r = df['y2032'],r = df['y2023'],Always the nearest name,wrong
+indicator,method,sum,suM,r = df['y2024'].suM(),r = df['y2024'].sum(),Always the nearest name,wrong
+indicator,method,sum,snm,r = df['y2024'].snm(),r = df['y2024'].sum(),Always the nearest name,wrong
+indicator,method,sum,usm,r = df['y2024'].usm(),r = df['y2024'].sum(),Always the nearest name,wrong
+indicator,method,sum,smu,r = df['y2024'].smu(),r = df['y2024'].sum(),Always the nearest name,wrong
+indicator,method,sum,suf,r = df['y2024'].suf(),r = df['y2024'].sum(),Always the nearest name,wrong
+indicator,method,std,stp,r = df['y2024'].stp(),r = df['y2024'].std(),Always the nearest name,wrong
+indicator,method,var,vae,r = df['y2024'].vae(),r = df['y2024'].var(),Always the nearest name,wrong
+indicator,method,min,mip,r = df['y2024'].mip(),r = df['y2024'].min(),Always the nearest name,wrong
+indicator,method,min,iin,r = df['y2024'].iin(),r = df['y2024'].min(),Always the nearest name,wrong
+indicator,method,max,mxa,r = df['y2024'].mxa(),r = df['y2024'].max(),Always the nearest name,wrong
+indicator,method,max,maX,r = df['y2024'].maX(),r = df['y2024'].max(),Always the nearest name,wrong
+indicator,method,max,ma,r = df['y2024'].ma(),r = df['y2024'].max(),Always the nearest name,wrong
+indicator,method,max,mat,r = df['y2024'].mat(),r = df['y2024'].max(),Always the nearest name,wrong
+indicator,method,unique,nuique,r = df['indicator'].nuique(),r = df['indicator'].unique(),Always the nearest name,wrong
+indicator,method,idxmin,idxmxn,r = df['y2024'].idxmxn(),r = df['y2024'].idxmin(),Always the nearest name,wrong
+indicator,method,isna,isan,r = df['y2024'].isan(),r = df['y2024'].isna(),Always the nearest name,wrong
+indicator,method,isna,isan,r = df['y2024'].isan(),r = df['y2024'].isna(),Always the nearest name,wrong
+indicator,method,isna,isnz,r = df['y2024'].isnz(),r = df['y2024'].isna(),Always the nearest name,wrong
+indicator,method,mode,moed,r = df['indicator'].moed(),r = df['indicator'].mode(),Always the nearest name,wrong
+indicator,method,mod,moa,r = df['y2024'].moa(2),r = df['y2024'].mod(2),Always the nearest name,wrong
+indicator,method,mod,mdo,r = df['y2024'].mdo(2),r = df['y2024'].mod(2),Always the nearest name,wrong

@@ -4,11 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "learnstat"
-version = "0.2.3"
+version = "0.2.4"
 description = "An AI-assisted learning companion for statistical analysis with pandas, NumPy, SciPy and Matplotlib."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
+authors = [{ name = "Umor Faruk" }]
 dependencies = [
     "pandas>=2.0",
     "numpy>=1.24",
@@ -23,8 +24,8 @@ all = ["matplotlib>=3.7", "scipy>=1.10", "ipython>=8.0"]
 dev = ["pytest>=7", "matplotlib>=3.7", "scipy>=1.10", "ipython>=8.0"]
 
 [project.urls]
-Homepage = "https://github.com/umorfaruksupto/leanstat"
-Repository = "https://github.com/umorfaruksupto/leanstat"
+Homepage = "https://github.com/suptoo/leanstat"
+Repository = "https://github.com/suptoo/leanstat"
 PyPI = "https://pypi.org/project/learnstat/"
 
 [project.scripts]

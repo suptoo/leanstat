@@ -1030,7 +1030,8 @@ class Executor:
     def _note_warnings(self, result: RunResult, stmt: ast.stmt | None = None, value: Any = None) -> None:
         notes = explain_warnings(self._caught)
         if stmt is not None:
-            notes += _nan_result_notes(stmt, value, self.ns, self._returned)
+            if not any("too small" in n for n in notes):  # a small-sample NaN is already explained
+                notes += _nan_result_notes(stmt, value, self.ns, self._returned)
         result.notes += [n for n in notes if n not in result.notes]
 
     def _error_line(self, exc: BaseException, stmt: ast.stmt) -> int | None:

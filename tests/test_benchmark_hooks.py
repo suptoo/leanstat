@@ -36,3 +36,10 @@ def test_matcher_can_be_swapped_for_ablation_and_restored(session):
         recovery.set_matcher(None)
     r = run(session, "n = df['country'].nuique()")
     assert not any(a.applied for a in r.attempts)
+
+
+def test_small_sample_nan_is_not_blamed_on_missing_values(session):
+    r = run(session, "from scipy import stats\nx = stats.shapiro([1, 2])")
+    assert r.ok and r.notes
+    assert any("too small" in n for n in r.notes)
+    assert not any("missing values" in n for n in r.notes)

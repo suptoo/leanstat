@@ -34,8 +34,9 @@ import re
 import sys
 import traceback
 import warnings
+from collections.abc import Callable
 from dataclasses import dataclass, field
-from typing import Any, Callable
+from typing import Any, cast
 
 import pandas as pd
 
@@ -286,7 +287,7 @@ def _fits_call(obj: Any, attr: str, call: ast.Call | None) -> bool:
     if any(isinstance(a, ast.Starred) for a in call.args) or any(k.arg is None for k in call.keywords):
         return True
     try:
-        inspect.signature(value).bind(*call.args, **{k.arg: None for k in call.keywords})
+        inspect.signature(value).bind(*call.args, **{k.arg: None for k in call.keywords if k.arg is not None})
     except TypeError:
         return False
     except ValueError:
@@ -301,7 +302,11 @@ def _diff(a: str, b: str) -> str:
     )
 
 
-def _replace_spans(src: str, spans: list[tuple[int, int, int, int, str]]) -> str:
+# (lineno, col, end_lineno, end_col, replacement); positions come from ast nodes of parsed code.
+Span = tuple[int | None, int | None, int | None, int | None, str]
+
+
+def _replace_spans(src: str, spans: list[Span]) -> str:
     """Replace (lineno, col, end_lineno, end_col, text) spans; line numbers are 1-based within src."""
     lines = src.splitlines(keepends=True)
     offsets = [0]
@@ -315,7 +320,8 @@ def _replace_spans(src: str, spans: list[tuple[int, int, int, int, str]]) -> str
 
     out = src
     for lineno, col, end_lineno, end_col, text in sorted(spans, key=lambda s: (s[0], s[1]), reverse=True):
-        a, b = pos(lineno, col), pos(end_lineno, end_col)
+        a = pos(cast(int, lineno), cast(int, col))
+        b = pos(cast(int, end_lineno), cast(int, end_col))
         out = out[:a] + text + out[b:]
     return out
 
@@ -342,11 +348,11 @@ def _safe_resolve(node: ast.AST, ns: dict) -> Any:
 
 
 def _frames_in(tree: ast.AST, ns: dict) -> list[tuple[str, pd.DataFrame]]:
-    out = []
+    out: list[tuple[str, pd.DataFrame]] = []
     for node in ast.walk(tree):
-        if isinstance(node, ast.Name) and isinstance(ns.get(node.id), pd.DataFrame):
-            if node.id not in [n for n, _ in out]:
-                out.append((node.id, ns[node.id]))
+        if (isinstance(node, ast.Name) and isinstance(ns.get(node.id), pd.DataFrame)
+                and node.id not in [n for n, _ in out]):
+            out.append((node.id, ns[node.id]))
     return out
 
 
@@ -451,6 +457,25 @@ def _nan_result_notes(stmt: ast.stmt, value: Any, ns: dict, returned: list | Non
     return []
 
 
+def _missing_keys(key: Any) -> list[str]:
+    """The missing column name(s) in a KeyError's argument.
+
+    Handles plain keys (``df['Score']``), list selections (``"['Income'] not in
+    index"``) and pandas' groupby messages (``"Column not found: Score"``,
+    ``"Columns not found: 'Score'"``).
+    """
+    if isinstance(key, str):
+        m = re.fullmatch(r"Column not found: (.+)", key, flags=re.S)
+        if m:
+            return [m.group(1)]
+        if re.search(r"not in index|not in columns|^Columns not found:", key):
+            return re.findall(r"'([^']+)'", key)
+        return [key]
+    if key is None:
+        return []
+    return re.findall(r"'([^']+)'", str(key))
+
+
 def diagnose(exc: BaseException, statement: str, line: int | None, ns: dict) -> Diagnosis:
     et = type(exc).__name__
     msg = str(exc).strip() or et
@@ -494,6 +519,8 @@ def diagnose(exc: BaseException, statement: str, line: int | None, ns: dict) -> 
     if isinstance(exc, KeyError):
         d.category = "column"
         key = exc.args[0] if exc.args else "?"
+        if isinstance(key, str) and key.startswith("Column not found: "):  # pandas groupby selection
+            key = key.removeprefix("Column not found: ")
         d.explanation = f"The key {key!r} does not exist - for DataFrames this usually means a misspelled column name."
         d.next_step = "Print `list(df.columns)` and use the exact column name."
         return d
@@ -541,7 +568,7 @@ def _data_quality_next_step(statement: str, ns: dict) -> str:
                 obj = _safe_resolve(node, ns)
                 if isinstance(obj, pd.Series) and not pd.api.types.is_numeric_dtype(obj):
                     frame = dotted_name(node.value) or "df"
-                    col = node.slice.value
+                    col = str(node.slice.value)
                     return (
                         f"`{frame}['{col}']` has dtype {obj.dtype}. Inspect the offending values with "
                         f"`{frame}[pd.to_numeric({frame}['{col}'], errors='coerce').isna()]['{col}'].unique()`, "
@@ -576,7 +603,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
         candidates = [k for k in ns if not k.startswith("_")] + dir(builtins)
         new = _match(name, candidates, cutoff=0.8)
         if new:
-            spans = [(n.lineno, n.col_offset, n.end_lineno, n.end_col_offset, new)
+            spans: list[Span] = [(n.lineno, n.col_offset, n.end_lineno, n.end_col_offset, new)
                      for n in ast.walk(tree) if isinstance(n, ast.Name) and n.id == name]
             return Fix("name", f"renamed `{name}` to the existing name `{new}`", _replace_spans(stmt_src, spans), {name: new})
         return None
@@ -611,13 +638,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
         return None
 
     if d.category == "column":
-        key = exc.args[0] if exc.args else None
-        if isinstance(key, str) and re.search(r"not in index|not in columns", key):
-            keys = re.findall(r"'([^']+)'", key)  # list selection: "['Income'] not in index"
-        elif isinstance(key, str):
-            keys = [key]
-        else:
-            keys = re.findall(r"'([^']+)'", str(key))
+        keys = _missing_keys(exc.args[0] if exc.args else None)
         frames = _frames_in(tree, ns)
         columns = [str(c) for _, f in frames for c in f.columns]
         if not columns:
@@ -656,7 +677,7 @@ def propose_fix(exc: BaseException, d: Diagnosis, stmt_src: str, ns: dict) -> Fi
                 new = KWARG_ALIASES.get(bad) or _match(bad, params | COMMON_KWARGS, cutoff=0.75)
                 if new and new != bad:
                     end_col = kw.value.col_offset
-                    span = (kw.lineno, kw.col_offset, kw.value.lineno, end_col, f"{new}=")
+                    span: Span = (kw.lineno, kw.col_offset, kw.value.lineno, end_col, f"{new}=")
                     return Fix("keyword", f"keyword `{bad}=` -> `{new}=`", _replace_spans(stmt_src, [span]), {bad: new})
             return None
         # invalid option value, e.g. kind='barr' or method='pearsn'
@@ -816,7 +837,7 @@ def validate_fix(original: str, fix: Fix) -> list[str]:
     if sorted(c for c in old_calls if c in STAT_FUNCS) != sorted(c for c in new_calls if c in STAT_FUNCS):
         problems.append("it would change the statistical method")
     old_kw = {(k.arg, ast.dump(k.value)) for n in ast.walk(old_tree) if isinstance(n, ast.Call) for k in n.keywords}
-    new_kw = {(fix.renames.get(k.arg, k.arg), ast.dump(k.value)) for n in ast.walk(new_tree) if isinstance(n, ast.Call) for k in n.keywords}
+    new_kw = {(fix.renames.get(k.arg, k.arg) if k.arg else k.arg, ast.dump(k.value)) for n in ast.walk(new_tree) if isinstance(n, ast.Call) for k in n.keywords}
     if fix.kind == "ai" and old_kw - new_kw:
         problems.append("it changes the arguments of a call")
     return problems
@@ -871,10 +892,12 @@ class Executor:
         replacements: dict[int, str] = {}
         lines = code.splitlines()
         for idx, stmt in enumerate(tree.body):
-            if start_line is not None and stmt.end_lineno < start_line:
+            end_lineno = stmt.end_lineno or stmt.lineno
+            if start_line is not None and end_lineno < start_line:
                 continue  # already executed by the caller
-            src = "\n".join(lines[stmt.lineno - 1: stmt.end_lineno])
-            exc = initial_exc if (initial_exc is not None and stmt.lineno <= start_line <= stmt.end_lineno) else None
+            src = "\n".join(lines[stmt.lineno - 1: end_lineno])
+            resumes_here = start_line is not None and stmt.lineno <= start_line <= end_lineno
+            exc = initial_exc if (initial_exc is not None and resumes_here) else None
             ok, value, new_src = self._run_statement(stmt, src, result, pending_exc=exc)
             if new_src != src:
                 replacements[idx] = new_src
@@ -972,6 +995,7 @@ class Executor:
 
     def _run_statement(self, stmt: ast.stmt, src: str, result: RunResult, pending_exc: BaseException | None = None):
         current = src
+        exc: BaseException
         seen_errors: set[tuple[str, str]] = set()
         for attempt_no in range(self.max_attempts + 1):
             if pending_exc is None:
@@ -1029,9 +1053,9 @@ class Executor:
 
     def _note_warnings(self, result: RunResult, stmt: ast.stmt | None = None, value: Any = None) -> None:
         notes = explain_warnings(self._caught)
-        if stmt is not None:
-            if not any("too small" in n for n in notes):  # a small-sample NaN is already explained
-                notes += _nan_result_notes(stmt, value, self.ns, self._returned)
+        # A small-sample NaN is already explained by the warning note.
+        if stmt is not None and not any("too small" in n for n in notes):
+            notes += _nan_result_notes(stmt, value, self.ns, self._returned)
         result.notes += [n for n in notes if n not in result.notes]
 
     def _error_line(self, exc: BaseException, stmt: ast.stmt) -> int | None:

@@ -38,7 +38,11 @@ def cmd_profile(args) -> int:
     s.verbose = False
     df = s.read_csv(args.data, name=args.name) if not args.data.endswith((".xlsx", ".xls")) else s.read_excel(args.data, name=args.name)
     del df
-    print(s.memory.md_path(s.profile().name).read_text(encoding="utf-8"))
+    prof = s.profile()
+    if prof is None:
+        print(f"Could not profile {args.data}.")
+        return 1
+    print(s.memory.md_path(prof.name).read_text(encoding="utf-8"))
     return 0
 
 
@@ -213,7 +217,7 @@ def _start(args, run_setup: bool) -> int:
     """The guided start: (optional) AI setup, a quick AI check, then the interactive session."""
     from . import config
     from .llm import LLMAssistant
-    from .setup import IO, run_wizard
+    from .setup import run_wizard
 
     if not _interactive():
         print("learnstat start needs an interactive terminal. Try: learnstat --help")

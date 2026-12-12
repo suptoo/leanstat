@@ -89,7 +89,7 @@ class DatasetProfile:
         return d
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "DatasetProfile":
+    def from_dict(cls, d: dict[str, Any]) -> DatasetProfile:
         d = dict(d)
         d["columns"] = {k: ColumnProfile(**v) for k, v in d["columns"].items()}
         return cls(**d)
@@ -211,7 +211,8 @@ def _profile_column(s: pd.Series, n_rows: int) -> ColumnProfile:
         if isinstance(s.dtype, pd.CategoricalDtype):
             col.kind = "categorical"
         elif n_unique == n_rows and n_rows > 20:
-            col.kind = "identifier" if _infer_meaning(name) and "identifier" in _infer_meaning(name) else "text"
+            meaning = _infer_meaning(name)
+            col.kind = "identifier" if meaning and "identifier" in meaning else "text"
         elif n_unique <= max(20, int(0.05 * n_rows)) or n_unique / max(len(non_null), 1) <= 0.5:
             col.kind = "categorical"
         else:

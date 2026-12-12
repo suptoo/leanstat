@@ -10,8 +10,8 @@ from __future__ import annotations
 
 import getpass
 import time
+from collections.abc import Callable
 from dataclasses import dataclass, field
-from typing import Callable
 
 from . import config, providers
 from .llm import AIError, LLMAssistant, fetch_models
@@ -175,7 +175,7 @@ def profile_name(io: IO, d: Draft) -> str:
 
 def _save(io: IO, d: Draft, tested: bool) -> str:
     name = profile_name(io, d)
-    path = config.save_profile(name, d.provider.id, d.base_url, d.api_key, d.model, activate=True)
+    config.save_profile(name, d.provider.id, d.base_url, d.api_key, d.model, activate=True)
     if tested:
         io.say("")
         io.say(f"Saved '{name}' ({d.model}) - now active.")

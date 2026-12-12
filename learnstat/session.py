@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import ast
 import os
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable
 
 import pandas as pd
 
@@ -221,6 +221,8 @@ class Session:
         return found
 
     def _ai_review(self, code: str, already: list[Suggestion]) -> list[Suggestion]:
+        if self.assistant is None:
+            return []
         items = self.assistant.review(code, self.profile_markdown(), [s.title for s in already]) or []
         out = []
         lines = code.splitlines()
@@ -266,6 +268,8 @@ class Session:
     def _ai_fixer(self, d: Diagnosis, src: str) -> Fix | None:
         names = {k: type(v).__name__ for k, v in self.ns.items() if not k.startswith("_") and not callable(v)}
         context = f"Variables: {names}\n\n{self.profile_markdown()[:12000]}"
+        if self.assistant is None:
+            return None
         data = self.assistant.propose_fix(src, f"{d.exc_type}: {d.message}", d.category, context)
         if not data or not data.get("can_fix") or not data.get("fixed_code", "").strip():
             if data and data.get("explanation"):

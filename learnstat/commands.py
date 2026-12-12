@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import TYPE_CHECKING, Callable
+from collections.abc import Callable
+from typing import TYPE_CHECKING
 
 from .knowledge import Concept, describe_concept, find_topic
 from .suggestions import Suggestion
@@ -59,7 +60,7 @@ def _concept_text(c: Concept, sections: tuple[str, ...]) -> str:
     return "\n".join(out)
 
 
-def _with_ai(session: "Session", kind: str, s: Suggestion, offline: str) -> str:
+def _with_ai(session: Session, kind: str, s: Suggestion, offline: str) -> str:
     if not session.assistant:
         return offline
     text = session.assistant.explain(kind, s.render(), offline, session.profile_markdown(), s.source_code or session.last_code)
@@ -68,7 +69,7 @@ def _with_ai(session: "Session", kind: str, s: Suggestion, offline: str) -> str:
     return offline + f"\n\n(AI explanation unavailable: {session.assistant.last_error}; showing the offline explanation.)"
 
 
-def _target(session: "Session", rest: str) -> tuple[Suggestion | None, str]:
+def _target(session: Session, rest: str) -> tuple[Suggestion | None, str]:
     sid, rest = _parse_id(rest)
     s = session.history.get(sid)
     if sid is not None and s is None:
@@ -79,7 +80,7 @@ def _target(session: "Session", rest: str) -> tuple[Suggestion | None, str]:
 # ---------------------------------------------------------------------------
 
 
-def cmd_describe(session: "Session", rest: str) -> str:
+def cmd_describe(session: Session, rest: str) -> str:
     s, err = _target(session, rest)
     result = session.last_result
     if s is None and not rest and result and result.attempts:
@@ -98,8 +99,10 @@ def cmd_describe(session: "Session", rest: str) -> str:
     return _with_ai(session, "describe", s, offline)
 
 
-def _describe_error(session: "Session") -> str:
+def _describe_error(session: Session) -> str:
     r = session.last_result
+    if r is None or not r.attempts:
+        return "No error to describe yet."
     a = r.attempts[-1]
     d = a.diagnosis
     out = [
@@ -119,7 +122,7 @@ def _describe_error(session: "Session") -> str:
     return "\n".join(out)
 
 
-def cmd_alternatives(session: "Session", rest: str) -> str:
+def cmd_alternatives(session: Session, rest: str) -> str:
     s, err = _target(session, rest)
     if s is None:
         return err or "No suggestion to give alternatives for yet."
@@ -131,7 +134,7 @@ def cmd_alternatives(session: "Session", rest: str) -> str:
     return _with_ai(session, "alternatives", s, offline)
 
 
-def cmd_learn(session: "Session", rest: str) -> str:
+def cmd_learn(session: Session, rest: str) -> str:
     if rest:
         c = find_topic(rest)
         if session.assistant:
@@ -152,7 +155,7 @@ def cmd_learn(session: "Session", rest: str) -> str:
     return _with_ai(session, "learn", s, offline)
 
 
-def cmd_fix(session: "Session", rest: str) -> str:
+def cmd_fix(session: Session, rest: str) -> str:
     r = session.last_result
     if r is None or (r.ok and not r.attempts):
         return "No failed code in this session."
@@ -171,7 +174,7 @@ def cmd_fix(session: "Session", rest: str) -> str:
     return "Retry " + ("succeeded." if retry.ok else "did not succeed - see the next step above.")
 
 
-def cmd_memory(session: "Session", rest: str) -> str:
+def cmd_memory(session: Session, rest: str) -> str:
     mem = session.dataset_memory()
     if mem is None:
         return "No dataset in memory. Load one with learnstat.read_csv(...) (or session.track(df))."
@@ -193,7 +196,7 @@ def cmd_memory(session: "Session", rest: str) -> str:
         session.memory.record_decision(mem, arg)
         return f"Decision recorded in {path}."
     if sub == "refresh":
-        for var, obj in session.ns.items():
+        for obj in session.ns.values():
             if session._frame_ids.get(id(obj)) == mem.profile.name:
                 session.track(obj, name=mem.profile.name, source=mem.profile.source, force=True)
                 return f"Re-profiled '{mem.profile.name}'."
@@ -201,7 +204,7 @@ def cmd_memory(session: "Session", rest: str) -> str:
     return "Usage: /memory [show | note <text> | decide <text> | refresh]"
 
 
-def cmd_suggestions(session: "Session", rest: str) -> str:
+def cmd_suggestions(session: Session, rest: str) -> str:
     if not session.history.items:
         return "No suggestions yet."
     return "\n".join(
@@ -209,7 +212,7 @@ def cmd_suggestions(session: "Session", rest: str) -> str:
     )
 
 
-def cmd_accept(session: "Session", rest: str) -> str:
+def cmd_accept(session: Session, rest: str) -> str:
     sid, _ = _parse_id(rest)
     s = session.history.get(sid) if sid else session.history.latest_pending()
     if s is None:
@@ -224,7 +227,7 @@ def cmd_accept(session: "Session", rest: str) -> str:
     return f"Accepted #{s.id}. Your code was not changed - here is the suggested version to adapt:\n\n{s.code or s.alternative}"
 
 
-def cmd_reject(session: "Session", rest: str) -> str:
+def cmd_reject(session: Session, rest: str) -> str:
     sid, reason = _parse_id(rest)
     s = session.history.get(sid) if sid else session.history.latest_pending()
     if s is None:
@@ -237,7 +240,7 @@ def cmd_reject(session: "Session", rest: str) -> str:
     return f"Rejected #{s.id}; your approach stays as written."
 
 
-def cmd_review(session: "Session", rest: str) -> str:
+def cmd_review(session: Session, rest: str) -> str:
     if not session.assistant:
         return f"AI review is {session.ai_status}."
     if not session.last_code:
@@ -247,7 +250,7 @@ def cmd_review(session: "Session", rest: str) -> str:
     return "\n".join(s.render() for s in found) or "No additional issues found."
 
 
-def cmd_ask(session: "Session", rest: str) -> str:
+def cmd_ask(session: Session, rest: str) -> str:
     if not rest:
         return "Usage: /ask <question>"
     if not session.assistant:
@@ -257,9 +260,9 @@ def cmd_ask(session: "Session", rest: str) -> str:
     )
 
 
-def cmd_ai(session: "Session", rest: str) -> str:
+def cmd_ai(session: Session, rest: str) -> str:
     from . import config
-    from .setup import describe_profile, run_wizard, use_saved, IO
+    from .setup import IO, describe_profile, run_wizard, use_saved
 
     sub, _, arg = rest.partition(" ")
     if sub == "list":
@@ -278,12 +281,12 @@ def cmd_ai(session: "Session", rest: str) -> str:
     return f"AI: {session.ai_status}"
 
 
-def cmd_status(session: "Session", rest: str) -> str:
+def cmd_status(session: Session, rest: str) -> str:
     names = ", ".join(session.datasets) or "none"
     return f"AI: {session.ai_status}\nDatasets: {names}\nMemory directory: {session.memory.directory}"
 
 
-COMMANDS: dict[str, Callable[["Session", str], str]] = {
+COMMANDS: dict[str, Callable[[Session, str], str]] = {
     "describe": cmd_describe,
     "alternatives": cmd_alternatives,
     "alt": cmd_alternatives,
@@ -301,7 +304,7 @@ COMMANDS: dict[str, Callable[["Session", str], str]] = {
 }
 
 
-def dispatch(session: "Session", text: str) -> str:
+def dispatch(session: Session, text: str) -> str:
     name, rest = _split(text)
     fn = COMMANDS.get(name)
     if fn is None:

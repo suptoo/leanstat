@@ -11,8 +11,8 @@ from __future__ import annotations
 
 import ast
 import difflib
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
-from typing import Callable, Iterator
 
 from .profile import ColumnProfile, DatasetProfile
 from .suggestions import Suggestion
@@ -315,7 +315,7 @@ def rule_categorical_on_numeric_chart(call: ast.Call, r: Resolver, code: str) ->
         if ref and ref.info.kind in ("categorical", "boolean", "text"):
             return Suggestion(
                 rule="hist_categorical",
-        keep_if="the categories are really ordered numeric codes (for example 1-5 ratings) and you want their distribution.",
+                keep_if="the categories are really ordered numeric codes (for example 1-5 ratings) and you want their distribution.",
                 concept="histogram_categorical",
                 title=f"Histogram of a categorical column (`{ref.column}`)",
                 problem=f"`{ref.column}` is categorical ({ref.info.n_unique} levels); histograms need a numeric scale.",
@@ -327,10 +327,9 @@ def rule_categorical_on_numeric_chart(call: ast.Call, r: Resolver, code: str) ->
     if name == "plot" and func.endswith("plt.plot") and call.args:
         ref = r.ref(call.args[0])
         if ref and ref.info.kind in ("categorical", "text"):
-            y = _src(code, call.args[1]) if len(call.args) > 1 else "df['y']"
             return Suggestion(
                 rule="line_categorical_x",
-        keep_if="the categories have a natural order, such as survey waves or age bands, and the line shows that order.",
+                keep_if="the categories have a natural order, such as survey waves or age bands, and the line shows that order.",
                 concept="categorical_axis",
                 title=f"Line plot over a categorical x-axis (`{ref.column}`)",
                 problem="A line connects neighbouring points, implying an order and trend that categories do not have.",
@@ -348,7 +347,7 @@ def rule_categorical_on_numeric_chart(call: ast.Call, r: Resolver, code: str) ->
             c = refs[0]
             return Suggestion(
                 rule="scatter_categorical",
-        keep_if="you add jitter on purpose to show every observation per group (a strip plot).",
+                keep_if="you add jitter on purpose to show every observation per group (a strip plot).",
                 concept="categorical_axis",
                 title=f"Scatter plot with a categorical axis (`{c.column}`)",
                 problem="Scatter plots assume both axes are numeric; points for a category pile up on one line.",
@@ -398,7 +397,7 @@ def rule_text_numbers(call: ast.Call, r: Resolver, code: str) -> Suggestion | No
             e = _expr_text(ref)
             return Suggestion(
                 rule="text_numbers",
-        keep_if="the column is an identifier or code (a postcode, a NACE code) that must stay text.",
+                keep_if="the column is an identifier or code (a postcode, a NACE code) that must stay text.",
                 concept="text_numbers",
                 title=f"`{ref.column}` is numbers stored as text",
                 problem=f"`{ref.column}` has dtype {ref.info.dtype}; numeric operations will fail or misbehave.",

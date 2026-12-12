@@ -37,9 +37,10 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from datasets import DATASETS  # noqa: E402
+
 from learnstat import recovery  # noqa: E402
 from learnstat.recovery import Executor  # noqa: E402
-from datasets import DATASETS  # noqa: E402
 
 N, C = "{N}", "{C}"
 
@@ -132,12 +133,14 @@ def build_cases(seed: int, reps: int) -> list[dict]:
     cases = []
     for ds, (load, num, cat) in DATASETS.items():
         df = load()
-        fill = lambda t: t.replace(N, num).replace(C, cat)  # noqa: E731
+        def fill(t: str, num: str = num, cat: str = cat) -> str:
+            return t.replace(N, num).replace(C, cat)
+
         series_attrs = set(dir(df[num])) | set(dir(df))
         targets = [("column", col, f"r = df[{col!r}]", None) for col in df.columns]
         targets += [("method", m, fill(t), None) for m, t in METHODS]
         targets += [("keyword", k, fill(t), f) for k, t, f in KEYWORDS]
-        for kind, name, template, func in targets:
+        for kind, name, template, _func in targets:
             for _ in range(reps):
                 for _try in range(50):
                     bad = slip(name, rng, identifier=kind != "column")

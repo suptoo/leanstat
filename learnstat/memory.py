@@ -13,6 +13,7 @@ User-written notes and analytical decisions survive re-profiling.
 from __future__ import annotations
 
 import json
+import os
 import re
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -43,7 +44,7 @@ class DatasetMemory:
 
 
 class MemoryStore:
-    def __init__(self, directory: str | Path = ".learnstat"):
+    def __init__(self, directory: str | os.PathLike[str] = ".learnstat"):
         self.directory = Path(directory)
 
     # -- paths ------------------------------------------------------------

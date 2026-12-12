@@ -9,6 +9,7 @@ import sys
 import time
 from pathlib import Path
 
+from . import __version__
 from .commands import is_command
 from .session import Session, set_session
 
@@ -158,7 +159,7 @@ def _interactive() -> bool:
 
 def cmd_config(args) -> int:
     from . import config
-    from .setup import describe_profile
+    from .wizard import describe_profile
 
     action = args.action
     try:
@@ -217,7 +218,7 @@ def _start(args, run_setup: bool) -> int:
     """The guided start: (optional) AI setup, a quick AI check, then the interactive session."""
     from . import config
     from .llm import LLMAssistant
-    from .setup import run_wizard
+    from .wizard import run_wizard
 
     if not _interactive():
         print("learnstat start needs an interactive terminal. Try: learnstat --help")
@@ -252,7 +253,7 @@ def cmd_setup(args) -> int:
     if not _interactive():
         print("learnstat setup is interactive. In scripts use: learnstat config set api_key|base_url|model <value>")
         return 2
-    from .setup import run_wizard
+    from .wizard import run_wizard
 
     run_wizard()
     from . import config
@@ -272,6 +273,7 @@ def cmd_start(args) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="learnstat", description="AI-assisted learning companion for statistics in Python.")
+    p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     p.add_argument("--memory-dir", default=os.environ.get("LEARNSTAT_MEMORY", ".learnstat"))
     p.add_argument("--no-ai", action="store_true", help="never call the AI; use offline rules only")
     p.add_argument("--data", help="dataset to load when starting the interactive session")

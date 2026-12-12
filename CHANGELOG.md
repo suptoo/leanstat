@@ -17,6 +17,8 @@ All notable changes to learnstat are listed here. The format follows
   the paper benchmark, and a build check with `twine check`.
 - `py.typed`, so type checkers use learnstat's annotations.
 - `CITATION.cff`, `CONTRIBUTING.md` and this changelog.
+- `learnstat --version` and `python -m learnstat`.
+- Tests for the command-line tool (`tests/test_cli.py`) and more slash-command tests; coverage is now 75%.
 
 ### Fixed
 - A misspelled column after `groupby` (for example `df.groupby("group")["Score"]`) is now repaired. pandas
@@ -28,6 +30,8 @@ All notable changes to learnstat are listed here. The format follows
 - Packaging metadata: SPDX licence expression, classifiers, keywords, and a single source for the version
   (`learnstat.__version__`).
 - The PyPI publish workflow runs the tests and `twine check` before uploading.
+- The guided AI setup module is now `learnstat.wizard` (was `learnstat.setup`, a name easily confused with a
+  packaging `setup.py`). It is internal; the `learnstat setup` command is unchanged.
 
 ## [0.2.3] - 2026-10-15
 

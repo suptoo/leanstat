@@ -3,7 +3,7 @@ import pytest
 from learnstat import config
 from learnstat.guide import run_guide
 from learnstat.session import Session
-from learnstat.setup import IO
+from learnstat.wizard import IO
 
 
 @pytest.fixture(autouse=True)

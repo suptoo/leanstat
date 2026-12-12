@@ -301,9 +301,9 @@ def profile_dataframe(df: pd.DataFrame, name: str, source: str | None = None) ->
                 if a >= b or (a, b) in seen:
                     continue
                 seen.add((a, b))
-                r = corr.loc[a, b]
+                r = float(corr.loc[a, b])  # type: ignore[arg-type]
                 if pd.notna(r) and abs(r) >= 0.5:
-                    correlations.append({"a": a, "b": b, "r": round(float(r), 3)})
+                    correlations.append({"a": a, "b": b, "r": round(r, 3)})
         correlations.sort(key=lambda d: -abs(d["r"]))
 
     try:
@@ -337,9 +337,9 @@ def profile_dataframe(df: pd.DataFrame, name: str, source: str | None = None) ->
         for note in c.notes:
             if any(w in note for w in ("missing", "Inconsistent", "Stored as text", "Constant", "outliers")):
                 issues.append(f"`{c.name}`: {note}")
-    for corr in correlations:
-        if abs(corr["r"]) >= 0.95:
-            issues.append(f"`{corr['a']}` and `{corr['b']}` are nearly collinear (r={corr['r']}).")
+    for pair in correlations:
+        if abs(pair["r"]) >= 0.95:
+            issues.append(f"`{pair['a']}` and `{pair['b']}` are nearly collinear (r={pair['r']}).")
     profile.issues = issues
     profile.suggested_analyses = _suggest_analyses(profile)
     return profile

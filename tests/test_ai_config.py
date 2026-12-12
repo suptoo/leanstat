@@ -147,7 +147,7 @@ class Script:
         self.answers, self.secrets, self.out = list(answers), list(secrets), []
 
     def io(self):
-        from learnstat.setup import IO
+        from learnstat.wizard import IO
 
         def ask(prompt):
             self.out.append(prompt)
@@ -175,7 +175,7 @@ def _custom_index():
 
 
 def test_wizard_happy_path_saves_and_activates(server):
-    from learnstat.setup import run_wizard
+    from learnstat.wizard import run_wizard
 
     # company -> (custom) url -> [hidden key] -> model 2 -> endpoint name
     script = Script([_custom_index(), server["url"], "2", "mine"], secrets=["sk-test-key"])
@@ -189,7 +189,7 @@ def test_wizard_happy_path_saves_and_activates(server):
 
 
 def test_wizard_bad_key_then_good_key(server):
-    from learnstat.setup import run_wizard
+    from learnstat.wizard import run_wizard
 
     server["require_key"] = "good"
     script = Script([_custom_index(), server["url"], "r", "1", "nm"], secrets=["bad", "good"])
@@ -199,7 +199,7 @@ def test_wizard_bad_key_then_good_key(server):
 
 
 def test_wizard_failed_test_can_pick_another_model(server):
-    from learnstat.setup import run_wizard
+    from learnstat.wizard import run_wizard
 
     # chat endpoint returns 404 for the first model; then the user quits
     server["status"] = 404
@@ -210,7 +210,7 @@ def test_wizard_failed_test_can_pick_another_model(server):
 
 
 def test_wizard_cancel_changes_nothing(server):
-    from learnstat.setup import run_wizard
+    from learnstat.wizard import run_wizard
 
     script = Script(["q"])
     assert run_wizard(script.io()) is None
@@ -218,7 +218,7 @@ def test_wizard_cancel_changes_nothing(server):
 
 
 def test_wizard_switch_and_delete_saved_profiles(server):
-    from learnstat.setup import run_wizard
+    from learnstat.wizard import run_wizard
 
     config.save_profile("a", "custom", server["url"], "k1", "gpt-a")
     config.save_profile("b", "custom", server["url"], "k2", "gpt-b")

@@ -181,7 +181,7 @@ learnstat/
   llm.py          optional AI backend (OpenAI-compatible endpoint)
   config.py       saved AI accounts: provider, api_key, base_url, model
   providers.py    presets for the AI companies
-  setup.py        guided terminal setup (company -> key -> model -> check)
+  wizard.py       guided terminal setup (company -> key -> model -> check)
   guide.py        the numbered home menu students use
   session.py      ties it together; read_csv/track/check/run
   commands.py     slash commands

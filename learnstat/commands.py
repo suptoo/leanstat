@@ -5,6 +5,8 @@ from __future__ import annotations
 from collections.abc import Callable
 from typing import TYPE_CHECKING
 
+import pandas as pd
+
 from .knowledge import Concept, describe_concept, find_topic
 from .suggestions import Suggestion
 
@@ -197,7 +199,7 @@ def cmd_memory(session: Session, rest: str) -> str:
         return f"Decision recorded in {path}."
     if sub == "refresh":
         for obj in session.ns.values():
-            if session._frame_ids.get(id(obj)) == mem.profile.name:
+            if isinstance(obj, pd.DataFrame) and session._frame_ids.get(id(obj)) == mem.profile.name:
                 session.track(obj, name=mem.profile.name, source=mem.profile.source, force=True)
                 return f"Re-profiled '{mem.profile.name}'."
         return "The tracked DataFrame is not in the current namespace; reload it to refresh."
@@ -262,7 +264,7 @@ def cmd_ask(session: Session, rest: str) -> str:
 
 def cmd_ai(session: Session, rest: str) -> str:
     from . import config
-    from .setup import IO, describe_profile, run_wizard, use_saved
+    from .wizard import IO, describe_profile, run_wizard, use_saved
 
     sub, _, arg = rest.partition(" ")
     if sub == "list":

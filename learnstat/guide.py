@@ -12,7 +12,7 @@ from collections.abc import Callable
 from pathlib import Path
 
 from .session import Session
-from .setup import IO, Cancelled, run_wizard
+from .wizard import IO, Cancelled, run_wizard
 
 DATA_TYPES = [("Data files", "*.csv *.tsv *.txt *.xlsx *.xls *.json *.parquet"), ("All files", "*.*")]
 SCRIPT_TYPES = [("Python files", "*.py"), ("All files", "*.*")]

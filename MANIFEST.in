@@ -1,0 +1,6 @@
+include CHANGELOG.md CITATION.cff CONTRIBUTING.md LICENSE README.md
+graft examples
+graft benchmarks
+prune benchmarks/results
+graft tests
+global-exclude __pycache__ *.py[cod] .learnstat

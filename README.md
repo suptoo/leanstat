@@ -1,6 +1,12 @@
 # learnstat
 
-An AI-assisted learning companion for statistical analysis in Python.
+[![PyPI](https://img.shields.io/pypi/v/learnstat)](https://pypi.org/project/learnstat/)
+[![Python versions](https://img.shields.io/pypi/pyversions/learnstat)](https://pypi.org/project/learnstat/)
+[![CI](https://github.com/suptoo/leanstat/actions/workflows/ci.yml/badge.svg)](https://github.com/suptoo/leanstat/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+A data-aware learning companion for statistical analysis in Python. **It fixes the slip and explains the method**:
+mechanical mistakes are repaired and shown as a diff, while every statistical decision is explained and left to you.
 
 You write ordinary **pandas / NumPy / SciPy / Matplotlib** code. learnstat:
 
@@ -12,17 +18,17 @@ You write ordinary **pandas / NumPy / SciPy / Matplotlib** code. learnstat:
 
 It's not a new language. Everything you learn uses the real pandas, SciPy and Matplotlib APIs, so the skills carry over to the rest of the ecosystem.
 
-[![PyPI](https://img.shields.io/pypi/v/learnstat)](https://pypi.org/project/learnstat/)
-
 ## Install
 
-From PyPI: <https://pypi.org/project/learnstat/>
+learnstat needs Python 3.10 or newer.
 
 ```bash
-pip install "learnstat[all]"      # from PyPI
-pip install -e ".[all]"        # pandas, numpy, matplotlib, scipy, ipython
-pip install -e .               # core only: profiling, rules, recovery
+pip install "learnstat[all]"   # recommended: adds Matplotlib, SciPy and IPython/Jupyter support
+pip install learnstat          # core only: profiling, suggestions, error recovery (pandas, NumPy, openpyxl)
 ```
+
+The extras can also be installed one at a time: `learnstat[viz]` (Matplotlib), `learnstat[stats]` (SciPy) and
+`learnstat[jupyter]` (IPython).
 
 ### Quick start
 
@@ -144,6 +150,13 @@ print(result.final_code)                # df.groupby(...)... your source is neve
 - `survey.md`: columns, types, missing values, likely column meanings (marked as guesses), distributions, relationships, data-quality issues, suggested analyses, assumptions, **your analytical decisions** and notes.
 - `survey.json`: the machine-readable cache. It includes a content fingerprint, so the data is only re-profiled when it actually changes. Decisions and notes carry over when that happens.
 
+## Advice, not verdicts
+
+Whether an alternative is better depends on what the analysis is for, which learnstat cannot see. So every
+suggestion has a **Keep yours if** line that says when your original choice is the right one (for example the
+mean, when you need totals). `/describe` and `/alternatives` give the trade-offs, and `/reject <id> <reason>`
+records your decision in the dataset memory so it is not suggested again.
+
 ## How error recovery stays safe
 
 - Code runs **one top-level statement at a time**. When statement *k* fails, only statement *k* is corrected and retried, so earlier side effects are never repeated.
@@ -174,20 +187,11 @@ learnstat/
   commands.py     slash commands
   ipython_ext.py  %load_ext learnstat
   cli.py          learnstat profile|check|watch|run|repl
+benchmarks/       reproduces the NTTS 2027 paper (Figure 2 and Table 1)
+tests/            pytest suite; tests/test_paper_claims.py guards what the paper describes
 ```
 
 Add a rule by writing a function `(call, resolver, code) -> Suggestion | None` in `advisor.py`, appending it to `RULES`, and adding its concept to `knowledge.py`.
-
-## Citing
-
-If you use learnstat, please cite the paper (see [`CITATION.cff`](CITATION.cff)).
-
-## Roadmap
-
-- A language-server (LSP) frontend for suggestions while typing in VS Code and JupyterLab. The advisor is already editor-agnostic.
-- More rules: multiple-comparison corrections, chi-square expected counts, normality checks before parametric tests, time-series plotting.
-- Learning-progress tracking, so advice fades as the user masters a concept.
-- A classroom study of whether learnstat improves method choice, compared with plain Jupyter and a general code assistant.
 
 ## Reproducing the NTTS 2027 paper
 
@@ -201,16 +205,29 @@ python benchmarks/trainee_script.py
 python benchmarks/generated_slips.py --seed 2028
 ```
 
-## Advice, not verdicts
+## Citing
 
-Whether an alternative is better depends on what the analysis is for, which learnstat cannot see. So every
-suggestion has a **Keep yours if** line that says when your original choice is the right one (for example the
-mean, when you need totals). `/describe` and `/alternatives` give the trade-offs, and `/reject <id> <reason>`
-records your decision in the dataset memory so it is not suggested again.
+If you use learnstat, please cite the paper (see [`CITATION.cff`](CITATION.cff)).
 
-## Tests
+## Roadmap
+
+- A language-server (LSP) frontend for suggestions while typing in VS Code and JupyterLab. The advisor is already editor-agnostic.
+- More rules: multiple-comparison corrections, chi-square expected counts, normality checks before parametric tests, time-series plotting.
+- Learning-progress tracking, so advice fades as the user masters a concept.
+- A classroom study of whether learnstat improves method choice, compared with plain Jupyter and a general code assistant.
+
+## Development
 
 ```bash
+git clone https://github.com/suptoo/leanstat && cd leanstat
 pip install -e ".[dev]"
-pytest
+pytest -m "not slow"     # the fast suite
+pytest                   # also re-runs the paper's generated-slip benchmark (about 20 s)
+ruff check . && mypy     # lint and type check
 ```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a rule, and [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

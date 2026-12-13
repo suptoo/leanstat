@@ -184,3 +184,11 @@ def test_nan_result_inside_print_is_explained(session):
     r = run(session, "print(stats.ttest_ind(df['score'], df['income']))")
     assert r.ok and not r.changed
     assert any("returned NaN" in n for n in r.notes)
+
+
+def test_misspelled_column_after_groupby_is_corrected(session):
+    # pandas reports these as "Column not found: Score" / "Columns not found: 'Score'"
+    r = run(session, "m = df.groupby('group')['Score'].median()")
+    assert r.ok and "'score'" in r.final_code
+    r = run(session, "m = df.groupby('group')[['Score', 'age']].median()")
+    assert r.ok and "'score'" in r.final_code

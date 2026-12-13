@@ -8,11 +8,11 @@ from __future__ import annotations
 
 import sys
 import warnings
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable
 
 from .session import Session
-from .setup import Cancelled, IO, run_wizard
+from .wizard import IO, Cancelled, run_wizard
 
 DATA_TYPES = [("Data files", "*.csv *.tsv *.txt *.xlsx *.xls *.json *.parquet"), ("All files", "*.*")]
 SCRIPT_TYPES = [("Python files", "*.py"), ("All files", "*.*")]
@@ -198,7 +198,7 @@ def run_guide(s: Session, io: IO | None = None, pick: Callable = pick_file,
                 _load(s, io, pick, skip="s")
             except Cancelled:
                 pass
-        actions: dict[str, Callable[[], None]] = {
+        actions: dict[str, Callable[[], object]] = {
             "1": lambda: _summary(s, io),
             "2": lambda: _ask_ai(s, io),
             "3": lambda: _check_script(s, io, pick),

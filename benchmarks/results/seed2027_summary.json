@@ -1,0 +1,161 @@
+{
+  "learnstat": {
+    "cases": 1251,
+    "silent_excluded": 0,
+    "correct": 1128,
+    "wrong": 0,
+    "refused": 123,
+    "correct_pct": 90.2,
+    "wrong_ci95_pct": [
+      0.0,
+      0.3
+    ],
+    "by": {
+      "dataset:indicator": {
+        "refused": 48,
+        "correct": 375
+      },
+      "dataset:lfs": {
+        "correct": 397,
+        "refused": 35
+      },
+      "dataset:survey": {
+        "correct": 356,
+        "refused": 40
+      },
+      "kind:column": {
+        "correct": 306,
+        "refused": 27
+      },
+      "kind:keyword": {
+        "correct": 216
+      },
+      "kind:method": {
+        "correct": 606,
+        "refused": 96
+      }
+    }
+  },
+  "Best match above 0.75": {
+    "cases": 1251,
+    "silent_excluded": 0,
+    "correct": 1087,
+    "wrong": 24,
+    "refused": 140,
+    "correct_pct": 86.9,
+    "wrong_ci95_pct": [
+      1.3,
+      2.8
+    ],
+    "by": {
+      "dataset:indicator": {
+        "refused": 43,
+        "correct": 366,
+        "wrong": 14
+      },
+      "dataset:lfs": {
+        "correct": 378,
+        "refused": 48,
+        "wrong": 6
+      },
+      "dataset:survey": {
+        "correct": 343,
+        "refused": 49,
+        "wrong": 4
+      },
+      "kind:column": {
+        "correct": 299,
+        "refused": 24,
+        "wrong": 10
+      },
+      "kind:keyword": {
+        "correct": 216
+      },
+      "kind:method": {
+        "correct": 572,
+        "wrong": 14,
+        "refused": 116
+      }
+    }
+  },
+  "difflib default (0.6)": {
+    "cases": 1251,
+    "silent_excluded": 0,
+    "correct": 1218,
+    "wrong": 29,
+    "refused": 4,
+    "correct_pct": 97.4,
+    "wrong_ci95_pct": [
+      1.6,
+      3.3
+    ],
+    "by": {
+      "dataset:indicator": {
+        "correct": 405,
+        "wrong": 15,
+        "refused": 3
+      },
+      "dataset:lfs": {
+        "correct": 424,
+        "wrong": 7,
+        "refused": 1
+      },
+      "dataset:survey": {
+        "correct": 389,
+        "wrong": 7
+      },
+      "kind:column": {
+        "correct": 323,
+        "wrong": 10
+      },
+      "kind:keyword": {
+        "correct": 216
+      },
+      "kind:method": {
+        "correct": 679,
+        "wrong": 19,
+        "refused": 4
+      }
+    }
+  },
+  "Always the nearest name": {
+    "cases": 1251,
+    "silent_excluded": 0,
+    "correct": 1174,
+    "wrong": 73,
+    "refused": 4,
+    "correct_pct": 93.8,
+    "wrong_ci95_pct": [
+      4.7,
+      7.3
+    ],
+    "by": {
+      "dataset:indicator": {
+        "correct": 389,
+        "wrong": 31,
+        "refused": 3
+      },
+      "dataset:lfs": {
+        "correct": 411,
+        "wrong": 20,
+        "refused": 1
+      },
+      "dataset:survey": {
+        "correct": 374,
+        "wrong": 22
+      },
+      "kind:column": {
+        "correct": 323,
+        "wrong": 10
+      },
+      "kind:keyword": {
+        "correct": 216
+      },
+      "kind:method": {
+        "correct": 635,
+        "wrong": 63,
+        "refused": 4
+      }
+    }
+  }
+}

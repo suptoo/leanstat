@@ -37,3 +37,26 @@ def test_describe_last_error(session):
 
 def test_unknown_command(session):
     assert "Unknown command" in session.command("/nope")
+
+
+def test_help_status_and_suggestions(session):
+    assert "/describe" in session.command("/help")
+    assert "AI: disabled" in session.command("/status")
+    session.check("df['income'].mean()", show=False)
+    assert "skewed" in session.command("/suggestions").lower()
+
+
+def test_memory_decide_and_refresh(session):
+    assert "Decision recorded" in session.command("/memory decide use the median for income")
+    assert "use the median for income" in session.command("/memory show")
+    assert "Re-profiled" in session.command("/memory refresh")
+
+
+def test_fix_and_describe_with_nothing_to_show(session):
+    assert "No failed code" in session.command("/fix")
+    assert "Nothing to describe" in session.command("/describe")
+
+
+def test_review_and_ask_without_ai_say_so(session):
+    assert "disabled" in session.command("/review df['income'].mean()")
+    assert "/learn" in session.command("/ask what is a median?")

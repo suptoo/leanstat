@@ -89,7 +89,7 @@ class DatasetProfile:
         return d
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "DatasetProfile":
+    def from_dict(cls, d: dict[str, Any]) -> DatasetProfile:
         d = dict(d)
         d["columns"] = {k: ColumnProfile(**v) for k, v in d["columns"].items()}
         return cls(**d)
@@ -211,7 +211,8 @@ def _profile_column(s: pd.Series, n_rows: int) -> ColumnProfile:
         if isinstance(s.dtype, pd.CategoricalDtype):
             col.kind = "categorical"
         elif n_unique == n_rows and n_rows > 20:
-            col.kind = "identifier" if _infer_meaning(name) and "identifier" in _infer_meaning(name) else "text"
+            meaning = _infer_meaning(name)
+            col.kind = "identifier" if meaning and "identifier" in meaning else "text"
         elif n_unique <= max(20, int(0.05 * n_rows)) or n_unique / max(len(non_null), 1) <= 0.5:
             col.kind = "categorical"
         else:
@@ -300,9 +301,9 @@ def profile_dataframe(df: pd.DataFrame, name: str, source: str | None = None) ->
                 if a >= b or (a, b) in seen:
                     continue
                 seen.add((a, b))
-                r = corr.loc[a, b]
+                r = float(corr.loc[a, b])  # type: ignore[arg-type]
                 if pd.notna(r) and abs(r) >= 0.5:
-                    correlations.append({"a": a, "b": b, "r": round(float(r), 3)})
+                    correlations.append({"a": a, "b": b, "r": round(r, 3)})
         correlations.sort(key=lambda d: -abs(d["r"]))
 
     try:
@@ -336,9 +337,9 @@ def profile_dataframe(df: pd.DataFrame, name: str, source: str | None = None) ->
         for note in c.notes:
             if any(w in note for w in ("missing", "Inconsistent", "Stored as text", "Constant", "outliers")):
                 issues.append(f"`{c.name}`: {note}")
-    for corr in correlations:
-        if abs(corr["r"]) >= 0.95:
-            issues.append(f"`{corr['a']}` and `{corr['b']}` are nearly collinear (r={corr['r']}).")
+    for pair in correlations:
+        if abs(pair["r"]) >= 0.95:
+            issues.append(f"`{pair['a']}` and `{pair['b']}` are nearly collinear (r={pair['r']}).")
     profile.issues = issues
     profile.suggested_analyses = _suggest_analyses(profile)
     return profile

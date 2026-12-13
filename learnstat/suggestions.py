@@ -14,6 +14,7 @@ class Suggestion:
     alternative: str  # which function / chart would be more suitable
     rationale: str  # why, for this dataset and objective
     code: str | None = None  # how to implement it
+    keep_if: str = ""  # when the user's original choice is the right one (the advice depends on the goal)
     line: int | None = None
     severity: str = "info"  # info | warning
     columns: list[str] = field(default_factory=list)
@@ -31,10 +32,12 @@ class Suggestion:
             f"    Instead:     {self.alternative}",
             f"    Why:         {self.rationale}",
         ]
+        if self.keep_if:
+            out.append(f"    Keep yours if: {self.keep_if}")
         if self.code:
             out.append("    How:")
             out += [f"        {ln}" for ln in self.code.splitlines()]
-        out.append(f"    -> /describe {self.id} to learn more, /accept {self.id} or /reject {self.id}")
+        out.append(f"    -> /describe {self.id} for the trade-offs, /accept {self.id} or /reject {self.id} <your reason>")
         return "\n".join(out)
 
 

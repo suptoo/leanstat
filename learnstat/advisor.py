@@ -11,8 +11,8 @@ from __future__ import annotations
 
 import ast
 import difflib
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
-from typing import Callable, Iterator
 
 from .profile import ColumnProfile, DatasetProfile
 from .suggestions import Suggestion
@@ -161,6 +161,7 @@ def rule_pie_many_categories(call: ast.Call, r: Resolver, code: str) -> Suggesti
     e = _expr_text(ref)
     return Suggestion(
         rule="pie_many_categories",
+        keep_if="the chart is for a general audience and only the largest one or two shares matter; merge small categories into \"Other\" first.",
         concept="part_to_whole_charts",
         title=f"Pie chart with {k} categories",
         problem=f"`{ref.column}` has {k} categories; slices this numerous are hard to compare by angle.",
@@ -192,14 +193,15 @@ def rule_mean_of_skewed(call: ast.Call, r: Resolver, code: str) -> Suggestion | 
     e = _expr_text(ref)
     return Suggestion(
         rule="mean_of_skewed",
+        keep_if="you need a total or a per-capita figure (mean x n adds up; the median does not), or you are comparing with published means.",
         concept="center_of_skewed_data",
         title=f"Mean of a skewed variable (`{ref.column}`)",
         problem=(
             f"`{ref.column}` is skewed (skew={skew}); its mean ({s.get('mean')}) differs from its "
             f"median ({s.get('median')}) and may not describe a typical value."
         ),
-        alternative="Report the median and IQR alongside (or instead of) the mean.",
-        rationale="The median is not pulled by the long tail, so it represents a typical observation better.",
+        alternative="Report the median and IQR alongside the mean; which one leads depends on your question.",
+        rationale="The median is not pulled by the long tail, so it describes a typical observation; the mean describes the total per unit.",
         code=(
             f"{e}.median()\n"
             f"{e}.quantile([0.25, 0.75])   # IQR\n"
@@ -215,6 +217,7 @@ def rule_ttest_equal_var(call: ast.Call, r: Resolver, code: str) -> Suggestion |
     args = ", ".join(_src(code, a) for a in call.args) or "a, b"
     return Suggestion(
         rule="ttest_equal_var",
+        keep_if="your protocol or a reference analysis prescribes Student's test, or the groups are equal-sized with similar spread; then the two tests agree closely.",
         concept="welch_t_test",
         title="t-test assumes equal variances",
         problem="`ttest_ind` defaults to Student's t-test, which assumes both groups have equal variance.",
@@ -248,6 +251,7 @@ def rule_nan_in_scipy(call: ast.Call, r: Resolver, code: str) -> Suggestion | No
     cols = ", ".join(f"`{x.column}` ({x.info.n_missing} missing)" for x in missing)
     return Suggestion(
         rule="nan_in_scipy",
+        keep_if="you have already decided how missing values are handled upstream; then make that visible in the code.",
         concept="missing_values_in_tests",
         title=f"Missing values passed to `{name}`",
         problem=f"{cols}. SciPy may return `nan` or fail instead of skipping them like pandas does.",
@@ -292,6 +296,7 @@ def rule_pearson_on_skewed(call: ast.Call, r: Resolver, code: str) -> Suggestion
         fix = "df.corr(method='spearman', numeric_only=True)"
     return Suggestion(
         rule="pearson_on_skewed",
+        keep_if="you want the strength of a linear relationship on the original scale and a scatter plot shows no influential outliers.",
         concept="correlation_method",
         title="Pearson correlation on skewed data",
         problem=f"Pearson's r is sensitive to skew and outliers, and these variables are skewed: {cols}.",
@@ -310,6 +315,7 @@ def rule_categorical_on_numeric_chart(call: ast.Call, r: Resolver, code: str) ->
         if ref and ref.info.kind in ("categorical", "boolean", "text"):
             return Suggestion(
                 rule="hist_categorical",
+                keep_if="the categories are really ordered numeric codes (for example 1-5 ratings) and you want their distribution.",
                 concept="histogram_categorical",
                 title=f"Histogram of a categorical column (`{ref.column}`)",
                 problem=f"`{ref.column}` is categorical ({ref.info.n_unique} levels); histograms need a numeric scale.",
@@ -321,9 +327,9 @@ def rule_categorical_on_numeric_chart(call: ast.Call, r: Resolver, code: str) ->
     if name == "plot" and func.endswith("plt.plot") and call.args:
         ref = r.ref(call.args[0])
         if ref and ref.info.kind in ("categorical", "text"):
-            y = _src(code, call.args[1]) if len(call.args) > 1 else "df['y']"
             return Suggestion(
                 rule="line_categorical_x",
+                keep_if="the categories have a natural order, such as survey waves or age bands, and the line shows that order.",
                 concept="categorical_axis",
                 title=f"Line plot over a categorical x-axis (`{ref.column}`)",
                 problem="A line connects neighbouring points, implying an order and trend that categories do not have.",
@@ -341,6 +347,7 @@ def rule_categorical_on_numeric_chart(call: ast.Call, r: Resolver, code: str) ->
             c = refs[0]
             return Suggestion(
                 rule="scatter_categorical",
+                keep_if="you add jitter on purpose to show every observation per group (a strip plot).",
                 concept="categorical_axis",
                 title=f"Scatter plot with a categorical axis (`{c.column}`)",
                 problem="Scatter plots assume both axes are numeric; points for a category pile up on one line.",
@@ -368,6 +375,7 @@ def rule_global_dropna(call: ast.Call, r: Resolver, code: str) -> Suggestion | N
     worst_s = ", ".join(f"`{c.name}` ({c.n_missing})" for c in worst if c.n_missing)
     return Suggestion(
         rule="global_dropna",
+        keep_if="every column will be used in the analysis and missingness is unrelated to the outcome; record that assumption.",
         concept="listwise_deletion",
         title=f"`{target.id}.dropna()` removes {lost} of {prof.n_rows} rows",
         problem=(
@@ -389,6 +397,7 @@ def rule_text_numbers(call: ast.Call, r: Resolver, code: str) -> Suggestion | No
             e = _expr_text(ref)
             return Suggestion(
                 rule="text_numbers",
+                keep_if="the column is an identifier or code (a postcode, a NACE code) that must stay text.",
                 concept="text_numbers",
                 title=f"`{ref.column}` is numbers stored as text",
                 problem=f"`{ref.column}` has dtype {ref.info.dtype}; numeric operations will fail or misbehave.",

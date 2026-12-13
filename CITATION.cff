@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use learnstat, please cite the paper below."
+title: "learnstat"
+type: software
+authors:
+  - family-names: "Faruk"
+    given-names: "Umor"
+    affiliation: "Rajshahi University of Engineering & Technology (RUET), Bangladesh"
+repository-code: "https://github.com/suptoo/leanstat"
+license: MIT
+version: "0.2.4"
+preferred-citation:
+  type: conference-paper
+  title: "Fix the slip, explain the method: a data-aware Python assistant for statistical training"
+  authors:
+    - family-names: "Faruk"
+      given-names: "Umor"
+      affiliation: "Rajshahi University of Engineering & Technology (RUET), Bangladesh"
+  conference:
+    name: "New Techniques and Technologies for Statistics (NTTS 2027)"
+    city: "Brussels"
+    country: "BE"
+    date-start: "2027-03-16"
+    date-end: "2027-03-18"
+  year: 2027

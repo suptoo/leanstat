@@ -3,6 +3,7 @@
 #   learnstat check analysis.py      (suggestions, nothing is run)
 #   learnstat run analysis.py        (suggestions + guarded error recovery)
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd

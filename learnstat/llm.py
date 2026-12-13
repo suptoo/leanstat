@@ -242,7 +242,7 @@ def _request(url: str, headers: dict, body: dict | None = None, timeout: float =
         if isinstance(reason, socket.timeout):
             raise AIError(f"timed out after {timeout:g}s waiting for {url}") from None
         raise AIError(f"could not connect to {url} ({reason}) - check the address and your internet connection") from None
-    except (socket.timeout, TimeoutError):
+    except TimeoutError:
         raise AIError(f"timed out after {timeout:g}s waiting for {url}") from None
     except ValueError:
         raise AIError(f"{url} did not return JSON - is it an OpenAI-compatible endpoint?") from None
